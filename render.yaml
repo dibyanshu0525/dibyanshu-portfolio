@@ -24,7 +24,7 @@ services:
   # 2. Next.js Frontend Web Service
   # -------------------------------------------------------------
   - type: web
-    name: dibyanshu-portfolio-frontend
+    name: dibyanshusharma
     runtime: node
     rootDir: frontend
     plan: free
