@@ -187,4 +187,4 @@ npm run build
 - **Phone**: +91 7979858941
 - **Location**: Pune, Maharashtra, India
 - **Medium**: [https://dibyanshusharma16.medium.com/](https://dibyanshusharma16.medium.com/)
-- **LinkedIn**: [https://linkedin.com/in/dibyanshu](https://linkedin.com/in/dibyanshu)
+- **LinkedIn**: [https://www.linkedin.com/in/dibyanshu0507/](https://linkedin.com/in/dibyanshu)
