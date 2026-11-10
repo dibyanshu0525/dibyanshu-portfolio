@@ -3,6 +3,71 @@ export interface ProjectMetric {
   value: string;
 }
 
+export interface PersonaDetail {
+  title: string;
+  roleType: "Buyer Persona" | "Daily User";
+  painPoint: string;
+  solution: string;
+  keyMetric: string;
+}
+
+export interface EnterpriseDocumentation {
+  executiveSummary: {
+    vision: string;
+    marketContext: string;
+    keyPillars: string[];
+  };
+  problemStatement: {
+    challenge: string;
+    operationalBottlenecks: string[];
+    costOfInaction: string;
+  };
+  targetAudience: PersonaDetail[];
+  valueProposition: {
+    roiPercentage: string;
+    timeToInsight: string;
+    ticketReduction: string;
+    tcoSummary: string;
+    costComparison: { metric: string; traditional: string; dataPilot: string }[];
+  };
+  functionalRequirements: {
+    coreCapabilities: { name: string; workflow: string; outcome: string }[];
+    adminControls: string[];
+    reportingAnalytics: string[];
+    visualizationEngine: string[];
+  };
+  securityCompliance: {
+    authentication: string[];
+    accessControl: string[];
+    dataProtection: string[];
+    complianceStandards: string[];
+    auditability: string[];
+  };
+  architectureNFRs: {
+    layers: { name: string; component: string; tech: string; description: string }[];
+    scalability: string[];
+    reliability: string[];
+    deploymentOptions: { model: string; suitableFor: string; description: string }[];
+  };
+  integrations: {
+    identityProviders: string[];
+    apisAndWebhooks: string[];
+    ecosystemConnectors: string[];
+  };
+  operationsLifecycle: {
+    implementationPhases: { phase: string; duration: string; deliverables: string }[];
+    supportSLAs: { severity: string; responseTime: string; resolutionTime: string; target: string }[];
+    changeManagement: string[];
+  };
+  traceWalkthrough?: {
+    userPrompt: string;
+    planGoal: string;
+    tasks: { id: string; title: string; type: string; status: string; explanation: string }[];
+    generatedSql: string;
+    smartNarrative: string;
+  };
+}
+
 export interface Project {
   slug: string;
   title: string;
@@ -17,6 +82,7 @@ export interface Project {
   features: string[];
   challenges?: string[];
   architecture?: string[];
+  enterpriseDoc?: EnterpriseDocumentation;
   live_url?: string;
   github_url?: string;
   featured: boolean;

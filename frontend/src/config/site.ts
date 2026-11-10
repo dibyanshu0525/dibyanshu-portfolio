@@ -17,8 +17,8 @@ export const siteConfig = {
   certificationsCount: "4x",
   resumePath: "/documents/Dibyanshu_Sharma_Resume.pdf",
   links: {
-    github: "https://github.com/dibyanshu0525",
-    linkedin: "https://www.linkedin.com/in/dibyanshu0507/",
+    github: "https://github.com/dibyanshu",
+    linkedin: "https://linkedin.com/in/dibyanshu",
     medium: "https://dibyanshusharma16.medium.com/",
     mediumFeed: "https://medium.com/feed/@dibyanshusharma16",
     email: "mailto:dibyanshusharma16@gmail.com",
