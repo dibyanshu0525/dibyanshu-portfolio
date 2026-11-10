@@ -3,43 +3,47 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import {
   ArrowLeft,
-  ExternalLink,
+  Briefcase,
   CheckCircle2,
   AlertTriangle,
   Layers,
   Sparkles,
-  Calendar,
-  Briefcase,
+  ExternalLink,
   Code2,
+  ShieldCheck,
+  Zap,
 } from "lucide-react";
 import { PROJECTS_DATA } from "@/content/projects/data";
 import { Badge } from "@/components/ui/Badge";
 import { Button } from "@/components/ui/Button";
 import { Card } from "@/components/ui/Card";
 import { constructMetadata } from "@/lib/metadata";
+import DataPilotDeepDive from "@/features/projects/DataPilotDeepDive";
 
 interface ProjectDetailsPageProps {
-  params: {
+  params: Promise<{
     slug: string;
-  };
+  }>;
 }
 
 export function generateStaticParams() {
   return PROJECTS_DATA.map((p) => ({ slug: p.slug }));
 }
 
-export function generateMetadata({ params }: ProjectDetailsPageProps): Metadata {
-  const project = PROJECTS_DATA.find((p) => p.slug === params.slug);
+export async function generateMetadata({ params }: ProjectDetailsPageProps): Promise<Metadata> {
+  const { slug } = await params;
+  const project = PROJECTS_DATA.find((p) => p.slug === slug);
   if (!project) return constructMetadata({ title: "Project Not Found" });
 
   return constructMetadata({
-    title: `${project.title} | Case Study`,
+    title: `${project.title} | Enterprise Case Study`,
     description: project.summary,
   });
 }
 
-export default function ProjectDetailsPage({ params }: ProjectDetailsPageProps) {
-  const project = PROJECTS_DATA.find((p) => p.slug === params.slug);
+export default async function ProjectDetailsPage({ params }: ProjectDetailsPageProps) {
+  const { slug } = await params;
+  const project = PROJECTS_DATA.find((p) => p.slug === slug);
 
   if (!project) {
     notFound();
@@ -68,6 +72,11 @@ export default function ProjectDetailsPage({ params }: ProjectDetailsPageProps) 
             <span className="text-[12px] text-slate-400 dark:text-slate-500">
               {project.timeline}
             </span>
+            {isDataPilot && (
+              <span className="inline-flex items-center gap-1 rounded-full bg-violet-100 px-2.5 py-0.5 text-[11px] font-bold text-violet-700 dark:bg-violet-950 dark:text-violet-300">
+                <Sparkles size={11} /> Flagship Enterprise Platform
+              </span>
+            )}
           </div>
 
           <h1 className="text-2xl font-bold tracking-tight text-slate-900 sm:text-4xl dark:text-white">
@@ -82,7 +91,7 @@ export default function ProjectDetailsPage({ params }: ProjectDetailsPageProps) 
             {project.client && (
               <>
                 <span>·</span>
-                <span>Client: {project.client}</span>
+                <span>Client / Scope: {project.client}</span>
               </>
             )}
           </div>
@@ -107,90 +116,95 @@ export default function ProjectDetailsPage({ params }: ProjectDetailsPageProps) 
           </div>
         )}
 
-        {/* Project Description */}
-        <div className="mt-10 space-y-8">
-          <Card>
-            <h2 className="text-lg font-bold text-slate-900 dark:text-white mb-3">
-              Overview &amp; Executive Summary
-            </h2>
-            <p className="text-[14px] leading-7 text-slate-600 dark:text-slate-300">
-              {project.description}
-            </p>
-          </Card>
-
-          {/* Key Capabilities */}
-          {project.features && project.features.length > 0 && (
+        {/* If this project has deep Enterprise Documentation (like DataPilot), render the deep-dive */}
+        {project.enterpriseDoc ? (
+          <DataPilotDeepDive doc={project.enterpriseDoc} />
+        ) : (
+          /* Standard case study layout for other projects */
+          <div className="mt-10 space-y-8">
             <Card>
-              <h2 className="text-lg font-bold text-slate-900 dark:text-white mb-4">
-                Key Features &amp; Capabilities
+              <h2 className="text-lg font-bold text-slate-900 dark:text-white mb-3">
+                Overview &amp; Executive Summary
               </h2>
-              <div className="space-y-3">
-                {project.features.map((feat, idx) => (
-                  <div key={idx} className="flex items-start gap-2.5 text-[13px] text-slate-700 dark:text-slate-300">
-                    <CheckCircle2 size={16} className="shrink-0 text-emerald-500 mt-0.5" />
-                    <span>{feat}</span>
-                  </div>
-                ))}
-              </div>
+              <p className="text-[14px] leading-7 text-slate-600 dark:text-slate-300">
+                {project.description}
+              </p>
             </Card>
-          )}
 
-          {/* Architecture Details */}
-          {project.architecture && project.architecture.length > 0 && (
-            <Card>
-              <div className="flex items-center gap-2 mb-4">
-                <Layers size={18} className="text-violet-600 dark:text-violet-400" />
-                <h2 className="text-lg font-bold text-slate-900 dark:text-white">
-                  Technical Architecture
+            {/* Key Capabilities */}
+            {project.features && project.features.length > 0 && (
+              <Card>
+                <h2 className="text-lg font-bold text-slate-900 dark:text-white mb-4">
+                  Key Features &amp; Capabilities
                 </h2>
-              </div>
-              <div className="space-y-2.5">
-                {project.architecture.map((item, idx) => (
-                  <div key={idx} className="flex items-start gap-2.5 text-[13px] text-slate-700 dark:text-slate-300">
-                    <span className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-violet-100 text-[10px] font-bold text-violet-700 dark:bg-violet-950 dark:text-violet-300 mt-0.5">
-                      {idx + 1}
-                    </span>
-                    <span>{item}</span>
-                  </div>
-                ))}
-              </div>
-            </Card>
-          )}
+                <div className="space-y-3">
+                  {project.features.map((feat, idx) => (
+                    <div key={idx} className="flex items-start gap-2.5 text-[13px] text-slate-700 dark:text-slate-300">
+                      <CheckCircle2 size={16} className="shrink-0 text-emerald-500 mt-0.5" />
+                      <span>{feat}</span>
+                    </div>
+                  ))}
+                </div>
+              </Card>
+            )}
 
-          {/* Engineering Challenges Solved */}
-          {project.challenges && project.challenges.length > 0 && (
+            {/* Architecture Details */}
+            {project.architecture && project.architecture.length > 0 && (
+              <Card>
+                <div className="flex items-center gap-2 mb-4">
+                  <Layers size={18} className="text-violet-600 dark:text-violet-400" />
+                  <h2 className="text-lg font-bold text-slate-900 dark:text-white">
+                    Technical Architecture
+                  </h2>
+                </div>
+                <div className="space-y-2.5">
+                  {project.architecture.map((item, idx) => (
+                    <div key={idx} className="flex items-start gap-2.5 text-[13px] text-slate-700 dark:text-slate-300">
+                      <span className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-violet-100 text-[10px] font-bold text-violet-700 dark:bg-violet-950 dark:text-violet-300 mt-0.5">
+                        {idx + 1}
+                      </span>
+                      <span>{item}</span>
+                    </div>
+                  ))}
+                </div>
+              </Card>
+            )}
+
+            {/* Engineering Challenges Solved */}
+            {project.challenges && project.challenges.length > 0 && (
+              <Card>
+                <h2 className="text-lg font-bold text-slate-900 dark:text-white mb-4">
+                  Complex Challenges Solved
+                </h2>
+                <div className="space-y-3">
+                  {project.challenges.map((ch, idx) => (
+                    <div key={idx} className="flex items-start gap-2.5 text-[13px] text-slate-700 dark:text-slate-300">
+                      <AlertTriangle size={16} className="shrink-0 text-amber-500 mt-0.5" />
+                      <span>{ch}</span>
+                    </div>
+                  ))}
+                </div>
+              </Card>
+            )}
+
+            {/* Tech Stack */}
             <Card>
               <h2 className="text-lg font-bold text-slate-900 dark:text-white mb-4">
-                Complex Challenges Solved
+                Technologies &amp; Libraries
               </h2>
-              <div className="space-y-3">
-                {project.challenges.map((ch, idx) => (
-                  <div key={idx} className="flex items-start gap-2.5 text-[13px] text-slate-700 dark:text-slate-300">
-                    <AlertTriangle size={16} className="shrink-0 text-amber-500 mt-0.5" />
-                    <span>{ch}</span>
-                  </div>
+              <div className="flex flex-wrap gap-2">
+                {project.technologies.map((tech) => (
+                  <span
+                    key={tech}
+                    className="rounded-xl border border-slate-200/90 bg-[#F7F8FC] px-3 py-1.5 text-[12px] font-semibold text-slate-800 dark:border-slate-800 dark:bg-slate-800 dark:text-slate-200"
+                  >
+                    {tech}
+                  </span>
                 ))}
               </div>
             </Card>
-          )}
-
-          {/* Tech Stack */}
-          <Card>
-            <h2 className="text-lg font-bold text-slate-900 dark:text-white mb-4">
-              Technologies &amp; Libraries
-            </h2>
-            <div className="flex flex-wrap gap-2">
-              {project.technologies.map((tech) => (
-                <span
-                  key={tech}
-                  className="rounded-xl border border-slate-200/90 bg-[#F7F8FC] px-3 py-1.5 text-[12px] font-semibold text-slate-800 dark:border-slate-800 dark:bg-slate-800 dark:text-slate-200"
-                >
-                  {tech}
-                </span>
-              ))}
-            </div>
-          </Card>
-        </div>
+          </div>
+        )}
 
         {/* Bottom CTA */}
         <div className="mt-12 flex items-center justify-between border-t border-slate-200/80 pt-6 dark:border-slate-800">
@@ -201,7 +215,7 @@ export default function ProjectDetailsPage({ params }: ProjectDetailsPageProps) 
             <ArrowLeft size={14} /> Back to Projects
           </Link>
           <Button href="/contact" variant="primary" size="sm">
-            Inquire About This Project
+            Inquire About This Platform
           </Button>
         </div>
       </div>
