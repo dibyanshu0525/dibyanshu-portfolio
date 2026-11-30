@@ -82,7 +82,7 @@ export default function AboutPage() {
             {/* Education */}
             <Card>
               <div className="flex items-center gap-2.5 mb-6">
-                <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-violet-50 text-violet-600 dark:bg-violet-950/60 dark:text-violet-300">
+                <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-coral-50 text-coral-600 dark:bg-coral-950/60 dark:text-coral-300">
                   <GraduationCap size={18} />
                 </span>
                 <h3 className="text-lg font-bold text-slate-900 dark:text-white">
@@ -94,14 +94,14 @@ export default function AboutPage() {
                 {siteConfig.education.map((edu, idx) => (
                   <div
                     key={idx}
-                    className="relative pl-6 border-l-2 border-violet-200 dark:border-violet-900/60 last:border-l-0"
+                    className="relative pl-6 border-l-2 border-coral-200 dark:border-coral-900/60 last:border-l-0"
                   >
-                    <span className="absolute -left-[5px] top-1.5 h-2 w-2 rounded-full bg-violet-600 dark:bg-violet-400" />
+                    <span className="absolute -left-[5px] top-1.5 h-2 w-2 rounded-full bg-coral-500 dark:bg-coral-400" />
                     <div className="flex flex-wrap items-center justify-between gap-1">
                       <h4 className="text-[14px] font-bold text-slate-900 dark:text-white">
                         {edu.degree}
                       </h4>
-                      <span className="text-[11px] font-semibold text-violet-600 dark:text-violet-400 bg-violet-50 dark:bg-violet-950/60 px-2 py-0.5 rounded">
+                      <span className="text-[11px] font-semibold text-coral-600 dark:text-coral-400 bg-coral-50 dark:bg-coral-950/60 px-2 py-0.5 rounded">
                         {edu.grade}
                       </span>
                     </div>
@@ -142,7 +142,7 @@ export default function AboutPage() {
                 </div>
                 <div className="flex items-center justify-between py-1.5">
                   <span className="text-slate-500">Email</span>
-                  <a href={siteConfig.links.email} className="font-semibold text-violet-600 hover:underline">
+                  <a href={siteConfig.links.email} className="font-semibold text-coral-600 hover:underline">
                     {siteConfig.email}
                   </a>
                 </div>
@@ -161,7 +161,7 @@ export default function AboutPage() {
 
             <Card>
               <div className="flex items-center gap-2 mb-4">
-                <Award size={18} className="text-violet-600 dark:text-violet-400" />
+                <Award size={18} className="text-coral-600 dark:text-coral-400" />
                 <h3 className="text-base font-bold text-slate-900 dark:text-white">
                   Microsoft Credentials
                 </h3>
@@ -173,7 +173,7 @@ export default function AboutPage() {
                     key={cert.code}
                     className="rounded-xl border border-slate-100 bg-slate-50/70 p-3 dark:border-slate-800 dark:bg-slate-900/60"
                   >
-                    <span className="rounded bg-violet-100 px-1.5 py-0.5 text-[9px] font-bold text-violet-700 dark:bg-violet-950 dark:text-violet-300">
+                    <span className="rounded bg-coral-100 px-1.5 py-0.5 text-[9px] font-bold text-coral-700 dark:bg-coral-950 dark:text-coral-300">
                       {cert.code}
                     </span>
                     <p className="mt-1 text-[12px] font-bold text-slate-800 dark:text-slate-200">
