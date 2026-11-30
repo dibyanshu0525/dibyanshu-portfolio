@@ -42,14 +42,14 @@ export default function ContactPage() {
 
               <div className="space-y-4 text-[13px]">
                 <div className="flex items-start gap-3">
-                  <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-violet-50 text-violet-600 dark:bg-violet-950/60 dark:text-violet-300">
+                  <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-coral-50 text-coral-600 dark:bg-coral-950/60 dark:text-coral-300">
                     <Mail size={16} />
                   </div>
                   <div>
                     <p className="text-[11px] font-semibold text-slate-400">Direct Email</p>
                     <a
                       href={`mailto:${siteConfig.email}`}
-                      className="font-semibold text-slate-800 hover:text-violet-600 transition dark:text-slate-200 dark:hover:text-violet-400"
+                      className="font-semibold text-slate-800 hover:text-coral-600 transition dark:text-slate-200 dark:hover:text-coral-400"
                     >
                       {siteConfig.email}
                     </a>
@@ -57,7 +57,7 @@ export default function ContactPage() {
                 </div>
 
                 <div className="flex items-start gap-3">
-                  <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-violet-50 text-violet-600 dark:bg-violet-950/60 dark:text-violet-300">
+                  <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-coral-50 text-coral-600 dark:bg-coral-950/60 dark:text-coral-300">
                     <Phone size={16} />
                   </div>
                   <div>
@@ -69,7 +69,7 @@ export default function ContactPage() {
                 </div>
 
                 <div className="flex items-start gap-3">
-                  <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-violet-50 text-violet-600 dark:bg-violet-950/60 dark:text-violet-300">
+                  <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-coral-50 text-coral-600 dark:bg-coral-950/60 dark:text-coral-300">
                     <MapPin size={16} />
                   </div>
                   <div>
@@ -101,7 +101,7 @@ export default function ContactPage() {
                   href={siteConfig.links.linkedin}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex items-center justify-between rounded-xl border border-slate-100 p-2.5 text-slate-700 hover:border-violet-300 hover:bg-violet-50/40 transition dark:border-slate-800 dark:text-slate-300 dark:hover:bg-slate-800"
+                  className="flex items-center justify-between rounded-xl border border-slate-100 p-2.5 text-slate-700 hover:border-coral-300 hover:bg-coral-50/40 transition dark:border-slate-800 dark:text-slate-300 dark:hover:bg-slate-800"
                 >
                   <span className="flex items-center gap-2">
                     <Linkedin size={16} className="text-blue-600" />
@@ -114,7 +114,7 @@ export default function ContactPage() {
                   href={siteConfig.links.medium}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex items-center justify-between rounded-xl border border-slate-100 p-2.5 text-slate-700 hover:border-violet-300 hover:bg-violet-50/40 transition dark:border-slate-800 dark:text-slate-300 dark:hover:bg-slate-800"
+                  className="flex items-center justify-between rounded-xl border border-slate-100 p-2.5 text-slate-700 hover:border-coral-300 hover:bg-coral-50/40 transition dark:border-slate-800 dark:text-slate-300 dark:hover:bg-slate-800"
                 >
                   <span className="flex items-center gap-2">
                     <BookOpen size={16} className="text-emerald-600" />
@@ -127,7 +127,7 @@ export default function ContactPage() {
                   href={siteConfig.links.github}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex items-center justify-between rounded-xl border border-slate-100 p-2.5 text-slate-700 hover:border-violet-300 hover:bg-violet-50/40 transition dark:border-slate-800 dark:text-slate-300 dark:hover:bg-slate-800"
+                  className="flex items-center justify-between rounded-xl border border-slate-100 p-2.5 text-slate-700 hover:border-coral-300 hover:bg-coral-50/40 transition dark:border-slate-800 dark:text-slate-300 dark:hover:bg-slate-800"
                 >
                   <span className="flex items-center gap-2">
                     <Github size={16} className="text-slate-800 dark:text-slate-200" />
