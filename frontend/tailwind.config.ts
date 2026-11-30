@@ -14,6 +14,12 @@ const palette = (name: string) => ({
   950: `var(--color-${name}-950)`,
 });
 
+const coffee = palette("coffee-bean");
+const ebony = palette("ebony");
+const teal = palette("muted-teal");
+const tan = palette("tan");
+const smoke = palette("white-smoke");
+
 const config: Config = {
   darkMode: "class",
   content: [
@@ -30,23 +36,37 @@ const config: Config = {
         surface: {
           DEFAULT: "var(--surface)",
           muted: "var(--surface-muted)",
-          light: "#fffaf9",
+          light: "var(--color-tan-50)",
           card: "#ffffff",
-          dark: "#160d0b",
-          darkCard: "#211310",
+          dark: "var(--color-ebony-950)",
+          darkCard: "var(--color-ebony-900)",
         },
-        brand: palette("vibrant-coral"),
-        coral: palette("vibrant-coral"),
-        emerald: palette("emerald"),
-        sky: palette("fresh-sky"),
-        gold: palette("sunflower-gold"),
-        tangerine: palette("tangerine-dream"),
+        brand: coffee,
+        coffee,
+        "coffee-bean": coffee,
+        ebony,
+        teal,
+        "muted-teal": teal,
+        tan,
+        smoke,
+        "white-smoke": smoke,
+
+        /* Semantic aliases keep existing components on the new palette. */
+        slate: ebony,
+        gray: smoke,
+        emerald: teal,
+        amber: tan,
+        gold: tan,
+        sky: smoke,
+        coral: coffee,
+        violet: coffee,
+        indigo: coffee,
+
         accent: {
-          coral: "var(--color-vibrant-coral-500)",
-          emerald: "var(--color-emerald-500)",
-          sky: "var(--color-fresh-sky-500)",
-          gold: "var(--color-sunflower-gold-500)",
-          tangerine: "var(--color-tangerine-dream-500)",
+          primary: "var(--color-coffee-bean-500)",
+          positive: "var(--color-muted-teal-500)",
+          warm: "var(--color-tan-500)",
+          neutral: "var(--color-white-smoke-500)",
         },
       },
       fontFamily: {
@@ -61,10 +81,10 @@ const config: Config = {
         mono: ["JetBrains Mono", "Fira Code", "Consolas", "monospace"],
       },
       boxShadow: {
-        card: "0 2px 12px rgba(91, 28, 14, 0.04)",
-        "card-hover": "0 10px 28px rgba(139, 28, 14, 0.10)",
-        "glow-sm": "0 0 20px rgba(232, 47, 23, 0.18)",
-        "glow-lg": "0 0 40px rgba(232, 47, 23, 0.28)",
+        card: "0 2px 12px rgba(28, 27, 23, 0.05)",
+        "card-hover": "0 10px 28px rgba(94, 24, 8, 0.12)",
+        "glow-sm": "0 0 20px rgba(235, 60, 20, 0.18)",
+        "glow-lg": "0 0 40px rgba(235, 60, 20, 0.28)",
       },
     },
   },
