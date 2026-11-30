@@ -58,6 +58,7 @@ const config: Config = {
         amber: tan,
         gold: tan,
         sky: smoke,
+        tangerine: tan,
         coral: coffee,
         violet: coffee,
         indigo: coffee,
