@@ -26,12 +26,12 @@ export default function ExperienceSection() {
           {EXPERIENCES_DATA.map((exp) => (
             <div
               key={exp.id}
-              className="rounded-2xl border border-slate-200/90 bg-white p-6 shadow-[0_2px_12px_rgba(25,35,70,0.02)] sm:p-8 dark:border-slate-800 dark:bg-[#111827]"
+              className="rounded-2xl border border-slate-200/90 bg-white p-6 shadow-[0_2px_12px_rgba(25,35,70,0.02)] sm:p-8 dark:border-slate-800 dark:bg-ebony-900"
             >
               <div className="flex flex-col justify-between gap-2 border-b border-slate-100 pb-5 sm:flex-row sm:items-center dark:border-slate-800/80">
                 <div>
                   <div className="flex items-center gap-2">
-                    <span className="flex h-7 w-7 items-center justify-center rounded-lg bg-violet-50 text-violet-600 dark:bg-violet-950/60 dark:text-violet-300">
+                    <span className="flex h-7 w-7 items-center justify-center rounded-lg bg-coffee-bean-50 text-coffee-bean-700 dark:bg-coffee-bean-950/60 dark:text-coffee-bean-300">
                       <Briefcase size={14} />
                     </span>
                     <h3 className="text-lg font-bold text-slate-900 dark:text-white">
@@ -67,7 +67,7 @@ export default function ExperienceSection() {
               <div className="mt-5 space-y-2.5">
                 {exp.bullets.map((bullet, idx) => (
                   <div key={idx} className="flex items-start gap-2.5 text-[13px] text-slate-700 dark:text-slate-300">
-                    <CheckCircle2 size={16} className="shrink-0 text-violet-600 mt-0.5 dark:text-violet-400" />
+                    <CheckCircle2 size={16} className="shrink-0 text-muted-teal-600 mt-0.5 dark:text-muted-teal-400" />
                     <span>{bullet}</span>
                   </div>
                 ))}
@@ -78,7 +78,7 @@ export default function ExperienceSection() {
                 {exp.technologies.map((tech) => (
                   <span
                     key={tech}
-                    className="rounded-lg border border-slate-200/60 bg-[#F7F8FC] px-2.5 py-1 text-[11px] font-medium text-slate-700 dark:border-slate-800 dark:bg-slate-800 dark:text-slate-300"
+                    className="rounded-lg border border-slate-200/60 bg-white-smoke-50 px-2.5 py-1 text-[11px] font-medium text-slate-700 dark:border-slate-800 dark:bg-ebony-800 dark:text-slate-300"
                   >
                     {tech}
                   </span>
@@ -91,7 +91,7 @@ export default function ExperienceSection() {
         {/* Certifications Row */}
         <div className="mt-12">
           <div className="mb-4 flex items-center gap-2">
-            <Award size={18} className="text-violet-600 dark:text-violet-400" />
+            <Award size={18} className="text-tan-600 dark:text-tan-300" />
             <h4 className="text-base font-bold text-slate-900 dark:text-white">
               Microsoft Official Certifications
             </h4>
@@ -100,9 +100,9 @@ export default function ExperienceSection() {
             {siteConfig.certifications.map((cert) => (
               <div
                 key={cert.code}
-                className="rounded-xl border border-slate-200/80 bg-white p-4 shadow-[0_2px_8px_rgba(25,35,70,0.02)] dark:border-slate-800 dark:bg-[#111827]"
+                className="rounded-xl border border-slate-200/80 bg-white p-4 shadow-[0_2px_8px_rgba(25,35,70,0.02)] dark:border-slate-800 dark:bg-ebony-900"
               >
-                <span className="rounded bg-violet-50 px-2 py-0.5 text-[10px] font-bold text-violet-700 dark:bg-violet-950/60 dark:text-violet-300">
+                <span className="rounded bg-coffee-bean-50 px-2 py-0.5 text-[10px] font-bold text-coffee-bean-700 dark:bg-coffee-bean-950/60 dark:text-coffee-bean-300">
                   {cert.code}
                 </span>
                 <p className="mt-2 text-[12px] font-bold text-slate-800 dark:text-slate-200 line-clamp-2">
