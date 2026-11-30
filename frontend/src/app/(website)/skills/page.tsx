@@ -47,7 +47,7 @@ export default function SkillsPage() {
             return (
               <Card key={category.title} className="p-6 sm:p-8">
                 <div className="flex items-center gap-3">
-                  <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-violet-50 text-violet-600 dark:bg-violet-950/60 dark:text-violet-300">
+                  <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-coffee-bean-50 text-coffee-bean-700 dark:bg-coffee-bean-950/60 dark:text-coffee-bean-300">
                     <Icon size={20} />
                   </span>
                   <div>
@@ -64,11 +64,11 @@ export default function SkillsPage() {
                   {category.skills.map((skill) => (
                     <div
                       key={skill.name}
-                      className="flex items-center justify-between rounded-xl border border-slate-100 bg-[#F7F8FC] px-4 py-2.5 dark:border-slate-800/80 dark:bg-slate-900/60"
+                      className="flex items-center justify-between rounded-xl border border-slate-100 bg-white-smoke-50 px-4 py-2.5 dark:border-slate-800/80 dark:bg-slate-900/60"
                     >
                       <div className="flex items-center gap-2">
                         {skill.highlight && (
-                          <span className="h-1.5 w-1.5 rounded-full bg-violet-600 dark:bg-violet-400" />
+                          <span className="h-1.5 w-1.5 rounded-full bg-coffee-bean-600 dark:bg-coffee-bean-400" />
                         )}
                         <span className="text-[13px] font-semibold text-slate-800 dark:text-slate-200">
                           {skill.name}
@@ -77,10 +77,10 @@ export default function SkillsPage() {
                       <span
                         className={`rounded px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider ${
                           skill.level === "Expert"
-                            ? "bg-violet-100 text-violet-800 dark:bg-violet-950 dark:text-violet-300"
+                            ? "bg-tan-100 text-tan-800 dark:bg-tan-950 dark:text-tan-200"
                             : skill.level === "Advanced"
-                            ? "bg-slate-200/70 text-slate-700 dark:bg-slate-800 dark:text-slate-300"
-                            : "bg-slate-100 text-slate-600 dark:bg-slate-800/50 dark:text-slate-400"
+                            ? "bg-white-smoke-200/70 text-white-smoke-800 dark:bg-white-smoke-900 dark:text-white-smoke-200"
+                            : "bg-ebony-100 text-ebony-700 dark:bg-ebony-800/50 dark:text-white-smoke-300"
                         }`}
                       >
                         {skill.level}
@@ -94,25 +94,25 @@ export default function SkillsPage() {
         </div>
 
         {/* Cloud & Certifications summary */}
-        <div className="mt-12 rounded-2xl border border-slate-200/90 bg-white p-6 shadow-sm dark:border-slate-800 dark:bg-[#111827]">
+        <div className="mt-12 rounded-2xl border border-slate-200/90 bg-white p-6 shadow-sm dark:border-slate-800 dark:bg-ebony-900">
           <h3 className="text-base font-bold text-slate-900 dark:text-white mb-4">
             Cloud &amp; Architecture Matrix
           </h3>
           <div className="grid grid-cols-2 gap-4 sm:grid-cols-4 text-center">
             <div className="p-3">
-              <p className="text-xl font-bold text-violet-600 dark:text-violet-400">Power BI</p>
+              <p className="text-xl font-bold text-coffee-bean-600 dark:text-coffee-bean-400">Power BI</p>
               <p className="text-[11px] text-slate-500 mt-1">Direct Lake &amp; Import</p>
             </div>
             <div className="p-3">
-              <p className="text-xl font-bold text-violet-600 dark:text-violet-400">Databricks</p>
+              <p className="text-xl font-bold text-coffee-bean-600 dark:text-coffee-bean-400">Databricks</p>
               <p className="text-[11px] text-slate-500 mt-1">Unity Catalog &amp; Delta Lake</p>
             </div>
             <div className="p-3">
-              <p className="text-xl font-bold text-violet-600 dark:text-violet-400">Microsoft Azure</p>
+              <p className="text-xl font-bold text-coffee-bean-600 dark:text-coffee-bean-400">Microsoft Azure</p>
               <p className="text-[11px] text-slate-500 mt-1">ADF, Synapse, ADLS Gen2</p>
             </div>
             <div className="p-3">
-              <p className="text-xl font-bold text-violet-600 dark:text-violet-400">FastAPI &amp; Next.js</p>
+              <p className="text-xl font-bold text-coffee-bean-600 dark:text-coffee-bean-400">FastAPI &amp; Next.js</p>
               <p className="text-[11px] text-slate-500 mt-1">REST APIs &amp; Modern UI</p>
             </div>
           </div>
