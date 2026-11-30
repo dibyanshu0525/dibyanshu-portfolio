@@ -16,12 +16,12 @@ export default function HeroSection() {
   return (
     <section className="relative overflow-hidden pt-12 pb-16 md:pt-20 md:pb-24">
       {/* Subtle background glow */}
-      <div className="pointer-events-none absolute -top-40 left-1/2 -z-10 h-[500px] w-[800px] -translate-x-1/2 rounded-full bg-gradient-to-tr from-violet-500/10 via-indigo-500/10 to-transparent blur-3xl dark:from-violet-500/15 dark:via-indigo-500/15" />
+      <div className="pointer-events-none absolute -top-40 left-1/2 -z-10 h-[500px] w-[800px] -translate-x-1/2 rounded-full bg-gradient-to-tr from-coral-500/10 via-coral-500/10 to-transparent blur-3xl dark:from-coral-500/15 dark:via-coral-500/15" />
 
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col items-center text-center">
           {/* Eyebrow badge */}
-          <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-violet-100 bg-white px-3.5 py-1.5 text-[11px] font-semibold uppercase tracking-[0.12em] text-violet-700 shadow-[0_2px_12px_rgba(50,40,100,0.04)] dark:border-violet-900/50 dark:bg-slate-900/80 dark:text-violet-300">
+          <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-coral-100 bg-white px-3.5 py-1.5 text-[11px] font-semibold uppercase tracking-[0.12em] text-coral-700 shadow-[0_2px_12px_rgba(50,40,100,0.04)] dark:border-coral-900/50 dark:bg-slate-900/80 dark:text-coral-300">
             <span className="flex h-2 w-2 rounded-full bg-emerald-500 animate-pulse" />
             <span>Consultant @ Deloitte Pune · 5.2+ Years Experience</span>
           </div>
@@ -29,7 +29,7 @@ export default function HeroSection() {
           {/* Main Title */}
           <h1 className="max-w-4xl text-3xl font-bold tracking-[-0.04em] text-slate-900 sm:text-5xl md:text-6xl dark:text-white">
             Engineering Enterprise BI &amp;{" "}
-            <span className="bg-gradient-to-r from-violet-600 via-indigo-600 to-indigo-500 bg-clip-text text-transparent">
+            <span className="bg-gradient-to-r from-coral-500 via-tangerine-500 to-coral-600 bg-clip-text text-transparent">
               AI Solutions
             </span>{" "}
             That Scale.
@@ -61,7 +61,7 @@ export default function HeroSection() {
               size="lg"
               className="gap-2"
             >
-              <BookOpen size={16} className="text-violet-600 dark:text-violet-400" />
+              <BookOpen size={16} className="text-coral-600 dark:text-coral-400" />
               <span>Read Medium Articles</span>
             </Button>
 
