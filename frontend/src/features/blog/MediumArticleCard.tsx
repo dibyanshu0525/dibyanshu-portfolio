@@ -16,7 +16,7 @@ interface MediumArticleCardProps {
 
 export function MediumArticleCard({ post }: MediumArticleCardProps) {
   return (
-    <article className="group flex flex-col justify-between overflow-hidden rounded-2xl border border-slate-200/90 bg-white shadow-[0_2px_12px_rgba(25,35,70,0.02)] transition duration-200 hover:-translate-y-1 hover:border-violet-300 hover:shadow-[0_12px_28px_rgba(40,35,90,0.06)] dark:border-slate-800 dark:bg-[#111827] dark:hover:border-violet-500/40">
+    <article className="group flex flex-col justify-between overflow-hidden rounded-2xl border border-slate-200/90 bg-white shadow-[0_2px_12px_rgba(25,35,70,0.02)] transition duration-200 hover:-translate-y-1 hover:border-coffee-bean-300 hover:shadow-[0_12px_28px_rgba(94,24,8,0.08)] dark:border-slate-800 dark:bg-ebony-900 dark:hover:border-coffee-bean-500/40">
       <div>
         {/* Thumbnail Header */}
         <div className="relative aspect-[16/9] w-full overflow-hidden bg-slate-100 dark:bg-slate-800">
@@ -28,7 +28,7 @@ export function MediumArticleCard({ post }: MediumArticleCardProps) {
               loading="lazy"
             />
           ) : (
-            <div className="flex h-full w-full items-center justify-center bg-gradient-to-br from-violet-600/10 via-indigo-500/10 to-slate-100 dark:to-slate-800">
+            <div className="flex h-full w-full items-center justify-center bg-gradient-to-br from-coffee-bean-600/10 via-tan-500/10 to-white-smoke-100 dark:to-ebony-800">
               <BookOpen size={36} className="text-violet-400 opacity-60" />
             </div>
           )}
@@ -60,7 +60,7 @@ export function MediumArticleCard({ post }: MediumArticleCardProps) {
           </div>
 
           {/* Title */}
-          <h3 className="text-base font-bold tracking-tight text-slate-900 group-hover:text-violet-600 transition dark:text-white dark:group-hover:text-violet-400">
+          <h3 className="text-base font-bold tracking-tight text-slate-900 group-hover:text-coffee-bean-600 transition dark:text-white dark:group-hover:text-coffee-bean-400">
             <a
               href={post.link}
               target="_blank"
@@ -98,7 +98,7 @@ export function MediumArticleCard({ post }: MediumArticleCardProps) {
           href={post.link}
           target="_blank"
           rel="noopener noreferrer"
-          className="inline-flex items-center gap-1.5 text-[12px] font-semibold text-violet-600 transition hover:text-violet-700 dark:text-violet-400 dark:hover:text-violet-300"
+          className="inline-flex items-center gap-1.5 text-[12px] font-semibold text-coffee-bean-600 transition hover:text-coffee-bean-700 dark:text-coffee-bean-400 dark:hover:text-coffee-bean-300"
         >
           <span>Read Full Article on Medium</span>
           <ExternalLink size={13} />
