@@ -66,14 +66,14 @@ export default async function ProjectDetailsPage({ params }: ProjectDetailsPageP
         {/* Header section */}
         <div className="space-y-4">
           <div className="flex flex-wrap items-center gap-2.5">
-            <Badge variant={isDataPilot ? "coral" : "emerald"} size="md">
+            <Badge variant={isDataPilot ? "coffee" : "teal"} size="md">
               {project.category}
             </Badge>
             <span className="text-[12px] text-slate-400 dark:text-slate-500">
               {project.timeline}
             </span>
             {isDataPilot && (
-              <span className="inline-flex items-center gap-1 rounded-full bg-violet-100 px-2.5 py-0.5 text-[11px] font-bold text-violet-700 dark:bg-violet-950 dark:text-violet-300">
+              <span className="inline-flex items-center gap-1 rounded-full bg-tan-100 px-2.5 py-0.5 text-[11px] font-bold text-tan-800 dark:bg-tan-950 dark:text-tan-200">
                 <Sparkles size={11} /> Flagship Enterprise Platform
               </span>
             )}
@@ -103,9 +103,9 @@ export default async function ProjectDetailsPage({ params }: ProjectDetailsPageP
             {project.metrics.map((m, idx) => (
               <div
                 key={idx}
-                className="rounded-2xl border border-slate-200/80 bg-white p-4 text-center shadow-[0_2px_8px_rgba(25,35,70,0.02)] dark:border-slate-800 dark:bg-[#111827]"
+                className="rounded-2xl border border-slate-200/80 bg-white p-4 text-center shadow-[0_2px_8px_rgba(25,35,70,0.02)] dark:border-slate-800 dark:bg-ebony-900"
               >
-                <p className="text-xl font-bold tracking-tight text-violet-600 dark:text-violet-400 sm:text-2xl">
+                <p className="text-xl font-bold tracking-tight text-coffee-bean-600 dark:text-coffee-bean-400 sm:text-2xl">
                   {m.value}
                 </p>
                 <p className="mt-1 text-[11px] font-semibold uppercase tracking-[0.08em] text-slate-500 dark:text-slate-400">
@@ -140,7 +140,7 @@ export default async function ProjectDetailsPage({ params }: ProjectDetailsPageP
                 <div className="space-y-3">
                   {project.features.map((feat, idx) => (
                     <div key={idx} className="flex items-start gap-2.5 text-[13px] text-slate-700 dark:text-slate-300">
-                      <CheckCircle2 size={16} className="shrink-0 text-emerald-500 mt-0.5" />
+                      <CheckCircle2 size={16} className="shrink-0 text-muted-teal-600 mt-0.5" />
                       <span>{feat}</span>
                     </div>
                   ))}
@@ -152,7 +152,7 @@ export default async function ProjectDetailsPage({ params }: ProjectDetailsPageP
             {project.architecture && project.architecture.length > 0 && (
               <Card>
                 <div className="flex items-center gap-2 mb-4">
-                  <Layers size={18} className="text-violet-600 dark:text-violet-400" />
+                  <Layers size={18} className="text-coffee-bean-600 dark:text-coffee-bean-400" />
                   <h2 className="text-lg font-bold text-slate-900 dark:text-white">
                     Technical Architecture
                   </h2>
@@ -160,7 +160,7 @@ export default async function ProjectDetailsPage({ params }: ProjectDetailsPageP
                 <div className="space-y-2.5">
                   {project.architecture.map((item, idx) => (
                     <div key={idx} className="flex items-start gap-2.5 text-[13px] text-slate-700 dark:text-slate-300">
-                      <span className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-violet-100 text-[10px] font-bold text-violet-700 dark:bg-violet-950 dark:text-violet-300 mt-0.5">
+                      <span className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-coffee-bean-100 text-[10px] font-bold text-coffee-bean-800 dark:bg-coffee-bean-950 dark:text-coffee-bean-200 mt-0.5">
                         {idx + 1}
                       </span>
                       <span>{item}</span>
@@ -179,7 +179,7 @@ export default async function ProjectDetailsPage({ params }: ProjectDetailsPageP
                 <div className="space-y-3">
                   {project.challenges.map((ch, idx) => (
                     <div key={idx} className="flex items-start gap-2.5 text-[13px] text-slate-700 dark:text-slate-300">
-                      <AlertTriangle size={16} className="shrink-0 text-amber-500 mt-0.5" />
+                      <AlertTriangle size={16} className="shrink-0 text-tan-600 mt-0.5" />
                       <span>{ch}</span>
                     </div>
                   ))}
@@ -196,7 +196,7 @@ export default async function ProjectDetailsPage({ params }: ProjectDetailsPageP
                 {project.technologies.map((tech) => (
                   <span
                     key={tech}
-                    className="rounded-xl border border-slate-200/90 bg-[#F7F8FC] px-3 py-1.5 text-[12px] font-semibold text-slate-800 dark:border-slate-800 dark:bg-slate-800 dark:text-slate-200"
+                    className="rounded-xl border border-slate-200/90 bg-white-smoke-50 px-3 py-1.5 text-[12px] font-semibold text-slate-800 dark:border-slate-800 dark:bg-ebony-800 dark:text-white-smoke-200"
                   >
                     {tech}
                   </span>
