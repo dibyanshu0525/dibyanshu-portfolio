@@ -13,7 +13,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en" suppressHydrationWarning>
-      <body className="min-h-screen flex flex-col font-sans transition-colors selection:bg-violet-500 selection:text-white">
+      <body className="min-h-screen flex flex-col font-sans transition-colors selection:bg-coffee-bean-500 selection:text-white">
         <Navbar />
         <main className="flex-1">{children}</main>
         <Footer />
