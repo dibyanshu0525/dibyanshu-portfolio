@@ -1,17 +1,17 @@
 import type { Config } from "tailwindcss";
 
 const palette = (name: string) => ({
-  50: `var(--color-${name}-50)`,
-  100: `var(--color-${name}-100)`,
-  200: `var(--color-${name}-200)`,
-  300: `var(--color-${name}-300)`,
-  400: `var(--color-${name}-400)`,
-  500: `var(--color-${name}-500)`,
-  600: `var(--color-${name}-600)`,
-  700: `var(--color-${name}-700)`,
-  800: `var(--color-${name}-800)`,
-  900: `var(--color-${name}-900)`,
-  950: `var(--color-${name}-950)`,
+  50: `rgb(var(--color-${name}-50-rgb) / <alpha-value>)`,
+  100: `rgb(var(--color-${name}-100-rgb) / <alpha-value>)`,
+  200: `rgb(var(--color-${name}-200-rgb) / <alpha-value>)`,
+  300: `rgb(var(--color-${name}-300-rgb) / <alpha-value>)`,
+  400: `rgb(var(--color-${name}-400-rgb) / <alpha-value>)`,
+  500: `rgb(var(--color-${name}-500-rgb) / <alpha-value>)`,
+  600: `rgb(var(--color-${name}-600-rgb) / <alpha-value>)`,
+  700: `rgb(var(--color-${name}-700-rgb) / <alpha-value>)`,
+  800: `rgb(var(--color-${name}-800-rgb) / <alpha-value>)`,
+  900: `rgb(var(--color-${name}-900-rgb) / <alpha-value>)`,
+  950: `rgb(var(--color-${name}-950-rgb) / <alpha-value>)`,
 });
 
 const coffee = palette("coffee-bean");
