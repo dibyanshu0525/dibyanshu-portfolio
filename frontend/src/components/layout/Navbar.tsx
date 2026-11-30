@@ -25,7 +25,7 @@ export default function Navbar() {
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
         {/* Brand Logo */}
         <Link href="/" className="flex items-center gap-2.5 group">
-          <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-violet-600 to-indigo-600 text-white shadow-md shadow-indigo-950/20 transition group-hover:scale-105">
+          <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-coral-500 to-tangerine-500 text-white shadow-md shadow-coral-950/20 transition group-hover:scale-105">
             <BarChart3 size={18} strokeWidth={2.4} />
           </div>
           <div>
@@ -64,12 +64,12 @@ export default function Navbar() {
               >
                 {item.label}
                 {isBlog && (
-                  <span className="ml-1.5 inline-flex items-center rounded bg-violet-100 px-1 py-0.2 text-[9px] font-semibold text-violet-700 dark:bg-violet-950/60 dark:text-violet-300">
+                  <span className="ml-1.5 inline-flex items-center rounded bg-coral-100 px-1 py-0.2 text-[9px] font-semibold text-coral-700 dark:bg-coral-950/60 dark:text-coral-300">
                     Medium
                   </span>
                 )}
                 {isActive && (
-                  <span className="absolute inset-x-2 -bottom-[19px] h-[2px] bg-violet-600 dark:bg-violet-400" />
+                  <span className="absolute inset-x-2 -bottom-[19px] h-[2px] bg-coral-500 dark:bg-coral-400" />
                 )}
               </Link>
             );
@@ -119,13 +119,13 @@ export default function Navbar() {
                   className={cn(
                     "flex items-center justify-between rounded-xl px-3 py-2.5 text-[13px] font-medium transition",
                     isActive
-                      ? "bg-violet-50 font-semibold text-violet-700 dark:bg-violet-950/40 dark:text-violet-300"
+                      ? "bg-coral-50 font-semibold text-coral-700 dark:bg-coral-950/40 dark:text-coral-300"
                       : "text-slate-600 hover:bg-slate-50 dark:text-slate-300 dark:hover:bg-slate-800"
                   )}
                 >
                   <span>{item.label}</span>
                   {item.href === "/blog" && (
-                    <span className="rounded bg-violet-100 px-1.5 py-0.5 text-[9px] font-semibold text-violet-700 dark:bg-violet-900 dark:text-violet-200">
+                    <span className="rounded bg-coral-100 px-1.5 py-0.5 text-[9px] font-semibold text-coral-700 dark:bg-coral-900 dark:text-coral-200">
                       Medium Dynamic
                     </span>
                   )}
@@ -138,7 +138,7 @@ export default function Navbar() {
             <a
               href={siteConfig.resumePath}
               download="Dibyanshu_Sharma_Resume.pdf"
-              className="flex w-full items-center justify-center gap-2 rounded-xl bg-violet-600 px-3 py-2.5 text-[12px] font-semibold text-white shadow-sm"
+              className="flex w-full items-center justify-center gap-2 rounded-xl bg-coral-500 px-3 py-2.5 text-[12px] font-semibold text-white shadow-sm"
             >
               <FileDown size={15} /> Download Full Resume
             </a>
