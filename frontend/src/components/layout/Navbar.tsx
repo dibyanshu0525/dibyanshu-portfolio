@@ -21,11 +21,11 @@ export default function Navbar() {
   const pathname = usePathname();
 
   return (
-    <header className="sticky top-0 z-50 w-full border-b border-slate-200/80 bg-white/90 backdrop-blur-md transition-colors dark:border-slate-800/80 dark:bg-[#0B0F19]/90">
+    <header className="sticky top-0 z-50 w-full border-b border-slate-200/80 bg-white/90 backdrop-blur-md transition-colors dark:border-slate-800/80 dark:bg-ebony-950/90">
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
         {/* Brand Logo */}
         <Link href="/" className="flex items-center gap-2.5 group">
-          <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-coral-500 to-tangerine-500 text-white shadow-md shadow-coral-950/20 transition group-hover:scale-105">
+          <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-coffee-bean-600 to-tan-500 text-white shadow-md shadow-coffee-bean-950/20 transition group-hover:scale-105">
             <BarChart3 size={18} strokeWidth={2.4} />
           </div>
           <div>
@@ -64,7 +64,7 @@ export default function Navbar() {
               >
                 {item.label}
                 {isBlog && (
-                  <span className="ml-1.5 inline-flex items-center rounded bg-coral-100 px-1 py-0.2 text-[9px] font-semibold text-coral-700 dark:bg-coral-950/60 dark:text-coral-300">
+                  <span className="ml-1.5 inline-flex items-center rounded bg-coffee-bean-100 px-1 py-0.2 text-[9px] font-semibold text-coffee-bean-700 dark:bg-coffee-bean-950/60 dark:text-coffee-bean-300">
                     Medium
                   </span>
                 )}
@@ -83,7 +83,7 @@ export default function Navbar() {
           <a
             href={siteConfig.resumePath}
             download="Dibyanshu_Sharma_Resume.pdf"
-            className="hidden items-center gap-1.5 rounded-xl bg-slate-900 px-3.5 py-2 text-[12px] font-medium text-white shadow-sm transition hover:bg-slate-800 sm:inline-flex dark:bg-white dark:text-slate-900 dark:hover:bg-slate-100"
+            className="hidden items-center gap-1.5 rounded-xl bg-coffee-bean-600 px-3.5 py-2 text-[12px] font-medium text-white shadow-sm transition hover:bg-coffee-bean-700 sm:inline-flex dark:bg-coffee-bean-400 dark:text-coffee-bean-950 dark:hover:bg-coffee-bean-300"
           >
             <FileDown size={14} />
             <span>Resume</span>
@@ -103,7 +103,7 @@ export default function Navbar() {
 
       {/* Mobile Drawer Menu */}
       {mobileOpen && (
-        <div className="border-b border-slate-200/80 bg-white/98 px-4 py-4 md:hidden dark:border-slate-800 dark:bg-[#0F172A]/98 backdrop-blur">
+        <div className="border-b border-slate-200/80 bg-white/98 px-4 py-4 md:hidden dark:border-slate-800 dark:bg-ebony-900/98 backdrop-blur">
           <div className="flex flex-col space-y-1">
             {siteConfig.navItems.map((item) => {
               const isActive =
@@ -119,13 +119,13 @@ export default function Navbar() {
                   className={cn(
                     "flex items-center justify-between rounded-xl px-3 py-2.5 text-[13px] font-medium transition",
                     isActive
-                      ? "bg-coral-50 font-semibold text-coral-700 dark:bg-coral-950/40 dark:text-coral-300"
+                      ? "bg-coral-50 font-semibold text-coffee-bean-700 dark:bg-coral-950/40 dark:text-coffee-bean-300"
                       : "text-slate-600 hover:bg-slate-50 dark:text-slate-300 dark:hover:bg-slate-800"
                   )}
                 >
                   <span>{item.label}</span>
                   {item.href === "/blog" && (
-                    <span className="rounded bg-coral-100 px-1.5 py-0.5 text-[9px] font-semibold text-coral-700 dark:bg-coral-900 dark:text-coral-200">
+                    <span className="rounded bg-coffee-bean-100 px-1.5 py-0.5 text-[9px] font-semibold text-coffee-bean-700 dark:bg-coffee-bean-900 dark:text-coffee-bean-200">
                       Medium Dynamic
                     </span>
                   )}
@@ -138,7 +138,7 @@ export default function Navbar() {
             <a
               href={siteConfig.resumePath}
               download="Dibyanshu_Sharma_Resume.pdf"
-              className="flex w-full items-center justify-center gap-2 rounded-xl bg-coral-500 px-3 py-2.5 text-[12px] font-semibold text-white shadow-sm"
+              className="flex w-full items-center justify-center gap-2 rounded-xl bg-coffee-bean-500 px-3 py-2.5 text-[12px] font-semibold text-white shadow-sm"
             >
               <FileDown size={15} /> Download Full Resume
             </a>
