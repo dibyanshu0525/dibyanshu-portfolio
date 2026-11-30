@@ -2,7 +2,7 @@ import React from "react";
 import { cn } from "@/lib/utils";
 
 interface BadgeProps extends React.HTMLAttributes<HTMLSpanElement> {
-  variant?: "default" | "coral" | "emerald" | "amber" | "sky" | "outline";
+  variant?: "default" | "coffee" | "teal" | "tan" | "smoke" | "coral" | "emerald" | "amber" | "sky" | "outline";
   size?: "sm" | "md";
   dot?: boolean;
 }
@@ -20,17 +20,25 @@ export function Badge({
 
   const variants = {
     default:
-      "bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-300",
+      "bg-ebony-50 text-ebony-700 dark:bg-ebony-800 dark:text-white-smoke-200",
+    coffee:
+      "bg-coffee-bean-50 text-coffee-bean-700 border border-coffee-bean-200/60 dark:bg-coffee-bean-950/40 dark:text-coffee-bean-300 dark:border-coffee-bean-800/50",
+    teal:
+      "bg-muted-teal-50 text-muted-teal-700 border border-muted-teal-200/60 dark:bg-muted-teal-950/40 dark:text-muted-teal-300 dark:border-muted-teal-800/50",
+    tan:
+      "bg-tan-50 text-tan-800 border border-tan-200/70 dark:bg-tan-950/40 dark:text-tan-200 dark:border-tan-800/50",
+    smoke:
+      "bg-white-smoke-50 text-white-smoke-700 border border-white-smoke-200/70 dark:bg-white-smoke-950/40 dark:text-white-smoke-200 dark:border-white-smoke-800/50",
     coral:
-      "bg-coral-50 text-coral-700 border border-coral-200/60 dark:bg-coral-950/40 dark:text-coral-300 dark:border-coral-800/50",
+      "bg-coffee-bean-50 text-coffee-bean-700 border border-coffee-bean-200/60 dark:bg-coffee-bean-950/40 dark:text-coffee-bean-300 dark:border-coffee-bean-800/50",
     emerald:
-      "bg-emerald-50 text-emerald-700 border border-emerald-200/60 dark:bg-emerald-950/40 dark:text-emerald-300 dark:border-emerald-800/50",
+      "bg-muted-teal-50 text-muted-teal-700 border border-muted-teal-200/60 dark:bg-muted-teal-950/40 dark:text-muted-teal-300 dark:border-muted-teal-800/50",
     amber:
-      "bg-amber-50 text-amber-700 border border-amber-200/60 dark:bg-amber-950/40 dark:text-amber-300 dark:border-amber-800/50",
+      "bg-tan-50 text-tan-800 border border-tan-200/70 dark:bg-tan-950/40 dark:text-tan-200 dark:border-tan-800/50",
     sky:
-      "bg-sky-50 text-sky-700 border border-sky-200/60 dark:bg-sky-950/40 dark:text-sky-300 dark:border-sky-800/50",
+      "bg-white-smoke-50 text-white-smoke-700 border border-white-smoke-200/70 dark:bg-white-smoke-950/40 dark:text-white-smoke-200 dark:border-white-smoke-800/50",
     outline:
-      "border border-slate-200 text-slate-600 bg-white dark:border-slate-800 dark:bg-slate-900 dark:text-slate-300",
+      "border border-ebony-200 text-ebony-700 bg-white dark:border-ebony-700 dark:bg-ebony-900 dark:text-white-smoke-200",
   };
 
   const sizes = {
@@ -39,12 +47,16 @@ export function Badge({
   };
 
   const dotColors = {
-    default: "bg-slate-500",
-    coral: "bg-coral-500",
-    emerald: "bg-emerald-500",
-    amber: "bg-amber-500",
-    sky: "bg-sky-500",
-    outline: "bg-slate-400",
+    default: "bg-ebony-500",
+    coffee: "bg-coffee-bean-500",
+    teal: "bg-muted-teal-500",
+    tan: "bg-tan-500",
+    smoke: "bg-white-smoke-500",
+    coral: "bg-coffee-bean-500",
+    emerald: "bg-muted-teal-500",
+    amber: "bg-tan-500",
+    sky: "bg-white-smoke-500",
+    outline: "bg-ebony-400",
   };
 
   return (
