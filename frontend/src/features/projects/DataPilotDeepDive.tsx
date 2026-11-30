@@ -75,7 +75,7 @@ export default function DataPilotDeepDive({ doc }: DataPilotDeepDiveProps) {
   return (
     <div className="mt-8 space-y-8">
       {/* Interactive Tab Navigation Bar */}
-      <div className="sticky top-16 z-30 -mx-4 overflow-x-auto border-b border-slate-200/90 bg-white/95 px-4 py-2.5 backdrop-blur-md dark:border-slate-800 dark:bg-[#0B0F19]/95 sm:mx-0 sm:rounded-2xl sm:border sm:px-3">
+      <div className="sticky top-16 z-30 -mx-4 overflow-x-auto border-b border-slate-200/90 bg-white/95 px-4 py-2.5 backdrop-blur-md dark:border-slate-800 dark:bg-ebony-950/95 sm:mx-0 sm:rounded-2xl sm:border sm:px-3">
         <nav className="flex space-x-1.5 min-w-max" aria-label="Documentation sections">
           {tabs.map((tab) => {
             const Icon = tab.icon;
@@ -102,7 +102,7 @@ export default function DataPilotDeepDive({ doc }: DataPilotDeepDiveProps) {
       {/* TAB 1: EXECUTIVE SUMMARY */}
       {activeTab === "overview" && (
         <div className="space-y-6 animate-in fade-in duration-300">
-          <div className="rounded-3xl border border-violet-200/70 bg-gradient-to-br from-violet-500/10 via-indigo-500/5 to-transparent p-6 sm:p-8 dark:border-violet-900/50">
+          <div className="rounded-3xl border border-violet-200/70 bg-gradient-to-br from-coffee-bean-500/10 via-tan-500/5 to-transparent p-6 sm:p-8 dark:border-violet-900/50">
             <div className="inline-flex items-center gap-2 rounded-full bg-violet-100 px-3 py-1 text-[11px] font-bold text-violet-700 dark:bg-violet-950/80 dark:text-violet-300">
               <Sparkles size={12} /> Product Vision & Strategic Charter
             </div>
@@ -123,7 +123,7 @@ export default function DataPilotDeepDive({ doc }: DataPilotDeepDiveProps) {
               return (
                 <div
                   key={idx}
-                  className="rounded-2xl border border-slate-200/80 bg-white p-5 shadow-[0_2px_8px_rgba(25,35,70,0.02)] dark:border-slate-800 dark:bg-[#111827]"
+                  className="rounded-2xl border border-slate-200/80 bg-white p-5 shadow-[0_2px_8px_rgba(25,35,70,0.02)] dark:border-slate-800 dark:bg-ebony-900"
                 >
                   <div className="flex items-center gap-3">
                     <div className="flex h-8 w-8 items-center justify-center rounded-xl bg-violet-100 text-[12px] font-bold text-violet-700 dark:bg-violet-950 dark:text-violet-300">
@@ -142,7 +142,7 @@ export default function DataPilotDeepDive({ doc }: DataPilotDeepDiveProps) {
           </div>
 
           {/* Quick Architecture Callout */}
-          <div className="rounded-2xl border border-slate-200/80 bg-white p-6 dark:border-slate-800 dark:bg-[#111827]">
+          <div className="rounded-2xl border border-slate-200/80 bg-white p-6 dark:border-slate-800 dark:bg-ebony-900">
             <h3 className="text-base font-bold text-slate-900 dark:text-white flex items-center gap-2">
               <Layers size={18} className="text-violet-600 dark:text-violet-400" />
               Core Technical Value Proposition
@@ -216,7 +216,7 @@ export default function DataPilotDeepDive({ doc }: DataPilotDeepDiveProps) {
                 return (
                   <div
                     key={idx}
-                    className="flex flex-col justify-between rounded-2xl border border-slate-200/80 bg-white p-5 shadow-[0_2px_8px_rgba(25,35,70,0.02)] dark:border-slate-800 dark:bg-[#111827]"
+                    className="flex flex-col justify-between rounded-2xl border border-slate-200/80 bg-white p-5 shadow-[0_2px_8px_rgba(25,35,70,0.02)] dark:border-slate-800 dark:bg-ebony-900"
                   >
                     <div>
                       <div className="flex items-center justify-between gap-2">
@@ -264,7 +264,7 @@ export default function DataPilotDeepDive({ doc }: DataPilotDeepDiveProps) {
       {/* TAB 3: TECHNICAL ARCHITECTURE & NFRS */}
       {activeTab === "architecture" && (
         <div className="space-y-6 animate-in fade-in duration-300">
-          <div className="rounded-3xl border border-slate-200/80 bg-white p-6 sm:p-8 dark:border-slate-800 dark:bg-[#111827]">
+          <div className="rounded-3xl border border-slate-200/80 bg-white p-6 sm:p-8 dark:border-slate-800 dark:bg-ebony-900">
             <h2 className="text-xl font-bold tracking-tight text-slate-900 dark:text-white sm:text-2xl flex items-center gap-2">
               <Layers size={22} className="text-violet-600 dark:text-violet-400" />
               End-to-End Enterprise System Architecture
@@ -274,7 +274,7 @@ export default function DataPilotDeepDive({ doc }: DataPilotDeepDiveProps) {
             </p>
 
             {/* Architecture Flow Diagram */}
-            <div className="mt-6 rounded-2xl border border-slate-200/90 bg-[#0F172A] p-5 text-slate-200 dark:border-slate-800">
+            <div className="mt-6 rounded-2xl border border-slate-200/90 bg-ebony-950 p-5 text-slate-200 dark:border-slate-800">
               <div className="text-[11px] font-mono uppercase tracking-wider text-violet-400 mb-3">
                 System Interaction Pipeline
               </div>
@@ -336,7 +336,7 @@ export default function DataPilotDeepDive({ doc }: DataPilotDeepDiveProps) {
 
           {/* Scalability & Reliability Benchmarks */}
           <div className="grid gap-4 md:grid-cols-2">
-            <div className="rounded-2xl border border-slate-200/80 bg-white p-5 dark:border-slate-800 dark:bg-[#111827]">
+            <div className="rounded-2xl border border-slate-200/80 bg-white p-5 dark:border-slate-800 dark:bg-ebony-900">
               <h3 className="text-base font-bold text-slate-900 dark:text-white flex items-center gap-2">
                 <Zap size={18} className="text-amber-500" />
                 Scalability & Performance Targets
@@ -351,7 +351,7 @@ export default function DataPilotDeepDive({ doc }: DataPilotDeepDiveProps) {
               </ul>
             </div>
 
-            <div className="rounded-2xl border border-slate-200/80 bg-white p-5 dark:border-slate-800 dark:bg-[#111827]">
+            <div className="rounded-2xl border border-slate-200/80 bg-white p-5 dark:border-slate-800 dark:bg-ebony-900">
               <h3 className="text-base font-bold text-slate-900 dark:text-white flex items-center gap-2">
                 <Activity size={18} className="text-emerald-500" />
                 Reliability & SLA Guarantees
@@ -368,7 +368,7 @@ export default function DataPilotDeepDive({ doc }: DataPilotDeepDiveProps) {
           </div>
 
           {/* Deployment Options */}
-          <div className="rounded-2xl border border-slate-200/80 bg-white p-6 dark:border-slate-800 dark:bg-[#111827]">
+          <div className="rounded-2xl border border-slate-200/80 bg-white p-6 dark:border-slate-800 dark:bg-ebony-900">
             <h3 className="text-base font-bold text-slate-900 dark:text-white flex items-center gap-2">
               <Server size={18} className="text-violet-600 dark:text-violet-400" />
               Enterprise Deployment Topologies
@@ -412,7 +412,7 @@ export default function DataPilotDeepDive({ doc }: DataPilotDeepDiveProps) {
 
           <div className="grid gap-4 md:grid-cols-2">
             {/* Authentication & Identity */}
-            <div className="rounded-2xl border border-slate-200/80 bg-white p-5 dark:border-slate-800 dark:bg-[#111827]">
+            <div className="rounded-2xl border border-slate-200/80 bg-white p-5 dark:border-slate-800 dark:bg-ebony-900">
               <h3 className="text-base font-bold text-slate-900 dark:text-white flex items-center gap-2">
                 <Lock size={18} className="text-violet-600 dark:text-violet-400" />
                 Authentication & Token Verification
@@ -428,7 +428,7 @@ export default function DataPilotDeepDive({ doc }: DataPilotDeepDiveProps) {
             </div>
 
             {/* Granular Access Control (RBAC & ABAC) */}
-            <div className="rounded-2xl border border-slate-200/80 bg-white p-5 dark:border-slate-800 dark:bg-[#111827]">
+            <div className="rounded-2xl border border-slate-200/80 bg-white p-5 dark:border-slate-800 dark:bg-ebony-900">
               <h3 className="text-base font-bold text-slate-900 dark:text-white flex items-center gap-2">
                 <Users size={18} className="text-emerald-500" />
                 Granular RBAC & ABAC Scopes
@@ -444,9 +444,9 @@ export default function DataPilotDeepDive({ doc }: DataPilotDeepDiveProps) {
             </div>
 
             {/* Data Protection & BYOC Security */}
-            <div className="rounded-2xl border border-slate-200/80 bg-white p-5 dark:border-slate-800 dark:bg-[#111827]">
+            <div className="rounded-2xl border border-slate-200/80 bg-white p-5 dark:border-slate-800 dark:bg-ebony-900">
               <h3 className="text-base font-bold text-slate-900 dark:text-white flex items-center gap-2">
-                <Database size={18} className="text-cyan-500" />
+                <Database size={18} className="text-muted-teal-500" />
                 Data Protection & Credential Isolation
               </h3>
               <ul className="mt-4 space-y-2.5 text-[12px] text-slate-600 dark:text-slate-300">
@@ -460,7 +460,7 @@ export default function DataPilotDeepDive({ doc }: DataPilotDeepDiveProps) {
             </div>
 
             {/* Compliance Standards & Certifications */}
-            <div className="rounded-2xl border border-slate-200/80 bg-white p-5 dark:border-slate-800 dark:bg-[#111827]">
+            <div className="rounded-2xl border border-slate-200/80 bg-white p-5 dark:border-slate-800 dark:bg-ebony-900">
               <h3 className="text-base font-bold text-slate-900 dark:text-white flex items-center gap-2">
                 <Globe size={18} className="text-indigo-500" />
                 Compliance Standards & Auditability
@@ -477,7 +477,7 @@ export default function DataPilotDeepDive({ doc }: DataPilotDeepDiveProps) {
           </div>
 
           {/* Audit Log Schema Highlight */}
-          <div className="rounded-2xl border border-slate-200/80 bg-white p-5 dark:border-slate-800 dark:bg-[#111827]">
+          <div className="rounded-2xl border border-slate-200/80 bg-white p-5 dark:border-slate-800 dark:bg-ebony-900">
             <h3 className="text-base font-bold text-slate-900 dark:text-white flex items-center gap-2">
               <FileText size={18} className="text-violet-600 dark:text-violet-400" />
               Immutable Audit Events Schema (001_security_foundation.sql)
@@ -485,7 +485,7 @@ export default function DataPilotDeepDive({ doc }: DataPilotDeepDiveProps) {
             <p className="mt-1 text-[13px] text-slate-600 dark:text-slate-400">
               Captures all administrative and user actions with actor UUIDs, target workspaces, and client IPs:
             </p>
-            <div className="mt-3 rounded-xl border border-slate-800 bg-[#0F172A] p-4 text-[12px] font-mono text-emerald-400">
+            <div className="mt-3 rounded-xl border border-slate-800 bg-ebony-950 p-4 text-[12px] font-mono text-emerald-400">
               CREATE TABLE public.audit_events (<br />
               &nbsp;&nbsp;id bigint generated always as identity primary key,<br />
               &nbsp;&nbsp;workspace_id uuid references public.workspaces(id),<br />
@@ -502,7 +502,7 @@ export default function DataPilotDeepDive({ doc }: DataPilotDeepDiveProps) {
       {/* TAB 5: FUNCTIONAL REQUIREMENTS & VISUAL EXPLORER */}
       {activeTab === "functional" && (
         <div className="space-y-6 animate-in fade-in duration-300">
-          <div className="rounded-3xl border border-slate-200/80 bg-white p-6 sm:p-8 dark:border-slate-800 dark:bg-[#111827]">
+          <div className="rounded-3xl border border-slate-200/80 bg-white p-6 sm:p-8 dark:border-slate-800 dark:bg-ebony-900">
             <h2 className="text-xl font-bold tracking-tight text-slate-900 dark:text-white sm:text-2xl flex items-center gap-2">
               <Cpu size={22} className="text-violet-600 dark:text-violet-400" />
               Itemized Functional Capabilities & Workflows
@@ -541,7 +541,7 @@ export default function DataPilotDeepDive({ doc }: DataPilotDeepDiveProps) {
           </div>
 
           {/* Visual Explorer Engine Showcase */}
-          <div className="rounded-2xl border border-slate-200/80 bg-white p-6 dark:border-slate-800 dark:bg-[#111827]">
+          <div className="rounded-2xl border border-slate-200/80 bg-white p-6 dark:border-slate-800 dark:bg-ebony-900">
             <h3 className="text-base font-bold text-slate-900 dark:text-white flex items-center gap-2">
               <BarChart3 size={18} className="text-violet-600 dark:text-violet-400" />
               Dynamic Visual Explorer Engine (50+ Visual Typologies)
@@ -568,7 +568,7 @@ export default function DataPilotDeepDive({ doc }: DataPilotDeepDiveProps) {
 
           {/* Admin Controls & Reporting */}
           <div className="grid gap-4 md:grid-cols-2">
-            <div className="rounded-2xl border border-slate-200/80 bg-white p-5 dark:border-slate-800 dark:bg-[#111827]">
+            <div className="rounded-2xl border border-slate-200/80 bg-white p-5 dark:border-slate-800 dark:bg-ebony-900">
               <h3 className="text-base font-bold text-slate-900 dark:text-white flex items-center gap-2">
                 <ShieldCheck size={18} className="text-violet-600 dark:text-violet-400" />
                 Centralized Admin Controls
@@ -583,7 +583,7 @@ export default function DataPilotDeepDive({ doc }: DataPilotDeepDiveProps) {
               </ul>
             </div>
 
-            <div className="rounded-2xl border border-slate-200/80 bg-white p-5 dark:border-slate-800 dark:bg-[#111827]">
+            <div className="rounded-2xl border border-slate-200/80 bg-white p-5 dark:border-slate-800 dark:bg-ebony-900">
               <h3 className="text-base font-bold text-slate-900 dark:text-white flex items-center gap-2">
                 <FileSpreadsheet size={18} className="text-emerald-500" />
                 Reporting &amp; Data Export Capabilities
@@ -604,7 +604,7 @@ export default function DataPilotDeepDive({ doc }: DataPilotDeepDiveProps) {
       {/* TAB 6: ROI & TOTAL COST OF OWNERSHIP (TCO) */}
       {activeTab === "roi" && (
         <div className="space-y-6 animate-in fade-in duration-300">
-          <div className="rounded-3xl border border-violet-200/80 bg-gradient-to-br from-violet-500/10 via-indigo-500/5 to-transparent p-6 sm:p-8 dark:border-violet-900/40">
+          <div className="rounded-3xl border border-violet-200/80 bg-gradient-to-br from-coffee-bean-500/10 via-tan-500/5 to-transparent p-6 sm:p-8 dark:border-violet-900/40">
             <div className="inline-flex items-center gap-1.5 rounded-full bg-violet-100 px-3 py-1 text-[11px] font-bold text-violet-800 dark:bg-violet-950 dark:text-violet-300">
               <DollarSign size={12} /> Executive ROI & Economic Value
             </div>
@@ -645,7 +645,7 @@ export default function DataPilotDeepDive({ doc }: DataPilotDeepDiveProps) {
           </div>
 
           {/* Cost Comparison Table */}
-          <div className="rounded-2xl border border-slate-200/80 bg-white p-6 dark:border-slate-800 dark:bg-[#111827]">
+          <div className="rounded-2xl border border-slate-200/80 bg-white p-6 dark:border-slate-800 dark:bg-ebony-900">
             <h3 className="text-base font-bold text-slate-900 dark:text-white flex items-center gap-2">
               <TrendingUp size={18} className="text-violet-600 dark:text-violet-400" />
               Comparative Economics: Traditional BI vs DataPilot Platform
@@ -677,7 +677,7 @@ export default function DataPilotDeepDive({ doc }: DataPilotDeepDiveProps) {
       {/* TAB 7: LIVE TRACE INSPECTOR & SQL SIMULATOR */}
       {activeTab === "trace-inspector" && doc.traceWalkthrough && (
         <div className="space-y-6 animate-in fade-in duration-300">
-          <div className="rounded-3xl border border-slate-800 bg-[#0B0F19] p-6 sm:p-8 text-slate-100">
+          <div className="rounded-3xl border border-slate-800 bg-ebony-950 p-6 sm:p-8 text-slate-100">
             <div className="flex flex-wrap items-center justify-between gap-3">
               <div className="inline-flex items-center gap-2 rounded-full bg-violet-950/80 px-3 py-1 text-[11px] font-mono font-bold text-violet-300 border border-violet-800/50">
                 <Terminal size={12} /> Closed-Loop Investigation Trace Simulator
@@ -745,7 +745,7 @@ export default function DataPilotDeepDive({ doc }: DataPilotDeepDiveProps) {
                   {copiedSql ? "✓ Copied" : "Copy SQL"}
                 </button>
               </div>
-              <pre className="mt-2 overflow-x-auto rounded-xl border border-slate-800 bg-[#050811] p-4 text-[12px] font-mono leading-5 text-emerald-400">
+              <pre className="mt-2 overflow-x-auto rounded-xl border border-slate-800 bg-ebony-950 p-4 text-[12px] font-mono leading-5 text-emerald-400">
                 {doc.traceWalkthrough.generatedSql}
               </pre>
             </div>
@@ -766,7 +766,7 @@ export default function DataPilotDeepDive({ doc }: DataPilotDeepDiveProps) {
       {/* TAB 8: OPERATIONS, LIFECYCLE & SUPPORT SLAS */}
       {activeTab === "lifecycle" && (
         <div className="space-y-6 animate-in fade-in duration-300">
-          <div className="rounded-3xl border border-slate-200/80 bg-white p-6 sm:p-8 dark:border-slate-800 dark:bg-[#111827]">
+          <div className="rounded-3xl border border-slate-200/80 bg-white p-6 sm:p-8 dark:border-slate-800 dark:bg-ebony-900">
             <h2 className="text-xl font-bold tracking-tight text-slate-900 dark:text-white sm:text-2xl flex items-center gap-2">
               <Clock size={22} className="text-violet-600 dark:text-violet-400" />
               Implementation Lifecycle & Enterprise Support SLAs
@@ -800,7 +800,7 @@ export default function DataPilotDeepDive({ doc }: DataPilotDeepDiveProps) {
           </div>
 
           {/* SLA Table */}
-          <div className="rounded-2xl border border-slate-200/80 bg-white p-6 dark:border-slate-800 dark:bg-[#111827]">
+          <div className="rounded-2xl border border-slate-200/80 bg-white p-6 dark:border-slate-800 dark:bg-ebony-900">
             <h3 className="text-base font-bold text-slate-900 dark:text-white flex items-center gap-2">
               <ShieldCheck size={18} className="text-emerald-500" />
               Contractual Support SLAs & Severity Matrix
@@ -830,7 +830,7 @@ export default function DataPilotDeepDive({ doc }: DataPilotDeepDiveProps) {
           </div>
 
           {/* Change Management Policies */}
-          <div className="rounded-2xl border border-slate-200/80 bg-white p-5 dark:border-slate-800 dark:bg-[#111827]">
+          <div className="rounded-2xl border border-slate-200/80 bg-white p-5 dark:border-slate-800 dark:bg-ebony-900">
             <h3 className="text-base font-bold text-slate-900 dark:text-white flex items-center gap-2">
               <RefreshCw size={18} className="text-violet-600 dark:text-violet-400" />
               Change Management & Deprecation Policy
