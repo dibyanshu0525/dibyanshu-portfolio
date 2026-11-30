@@ -28,15 +28,15 @@ export const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(
 
     const variants = {
       primary:
-        "bg-slate-900 text-white hover:bg-slate-800 shadow-sm dark:bg-white dark:text-slate-900 dark:hover:bg-slate-100",
+        "bg-coffee-bean-600 text-white hover:bg-coffee-bean-700 shadow-sm dark:bg-coffee-bean-400 dark:text-coffee-bean-950 dark:hover:bg-coffee-bean-300",
       secondary:
-        "bg-white border border-slate-200 text-slate-800 hover:bg-slate-50 dark:bg-slate-800 dark:border-slate-700 dark:text-slate-200 dark:hover:bg-slate-700",
+        "bg-white border border-ebony-200 text-ebony-800 hover:bg-tan-50 dark:bg-ebony-800 dark:border-ebony-700 dark:text-white-smoke-200 dark:hover:bg-ebony-700",
       outline:
-        "border border-slate-200/90 text-slate-700 hover:border-coral-300 hover:bg-coral-50/50 dark:border-slate-700 dark:text-slate-300 dark:hover:border-coral-500/40 dark:hover:bg-coral-950/20",
+        "border border-ebony-200 text-ebony-700 hover:border-coffee-bean-300 hover:bg-coffee-bean-50/60 dark:border-ebony-700 dark:text-white-smoke-200 dark:hover:border-coffee-bean-500/40 dark:hover:bg-coffee-bean-950/30",
       ghost:
-        "text-slate-600 hover:bg-slate-100 dark:text-slate-400 dark:hover:bg-slate-800 dark:hover:text-slate-200",
+        "text-ebony-700 hover:bg-white-smoke-100 dark:text-white-smoke-300 dark:hover:bg-ebony-800 dark:hover:text-white-smoke-100",
       gradient:
-        "bg-gradient-to-r from-coral-500 to-tangerine-500 text-white hover:from-coral-500 hover:to-coral-500 shadow-md shadow-coral-950/20 hover:shadow-coral-950/30 hover:-translate-y-0.5",
+        "bg-gradient-to-r from-coffee-bean-500 to-coffee-bean-700 text-white hover:from-coffee-bean-400 hover:to-coffee-bean-600 shadow-md shadow-coffee-bean-950/20 hover:shadow-coffee-bean-950/30 hover:-translate-y-0.5",
     };
 
     const sizes = {
