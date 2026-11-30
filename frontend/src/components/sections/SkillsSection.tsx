@@ -18,7 +18,7 @@ const ICON_MAP: Record<string, any> = {
 
 export default function SkillsSection() {
   return (
-    <section className="py-16 md:py-20 bg-slate-50/60 dark:bg-[#0B0F19]/40 border-t border-slate-200/60 dark:border-slate-800/80">
+    <section className="py-16 md:py-20 bg-white-smoke-50/70 dark:bg-ebony-950/50 border-t border-slate-200/60 dark:border-slate-800/80">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <SectionHeader
           eyebrow="Technical Repertoire"
@@ -35,7 +35,7 @@ export default function SkillsSection() {
               <Card key={category.title} hover className="flex flex-col justify-between">
                 <div>
                   <div className="flex items-center gap-3">
-                    <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-coral-50 text-coral-600 dark:bg-coral-950/60 dark:text-coral-300">
+                    <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-coffee-bean-50 text-coffee-bean-700 dark:bg-coffee-bean-950/60 dark:text-coffee-bean-300">
                       <Icon size={20} />
                     </span>
                     <div>
@@ -54,12 +54,12 @@ export default function SkillsSection() {
                         key={skill.name}
                         className={`inline-flex items-center gap-1.5 rounded-xl border px-3 py-1.5 text-[12px] font-medium transition ${
                           skill.highlight
-                            ? "border-coral-200 bg-coral-50/60 text-coral-800 font-semibold dark:border-coral-900/50 dark:bg-coral-950/40 dark:text-coral-300"
-                            : "border-slate-200/80 bg-white text-slate-700 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-300"
+                            ? "border-coffee-bean-200 bg-coffee-bean-50/60 text-coffee-bean-800 font-semibold dark:border-coffee-bean-900/50 dark:bg-coffee-bean-950/40 dark:text-coffee-bean-300"
+                            : "border-slate-200/80 bg-white text-slate-700 dark:border-slate-800 dark:bg-ebony-900 dark:text-white-smoke-200"
                         }`}
                       >
                         {skill.highlight && (
-                          <span className="h-1.5 w-1.5 rounded-full bg-coral-500 dark:bg-coral-400" />
+                          <span className="h-1.5 w-1.5 rounded-full bg-coffee-bean-500 dark:bg-coffee-bean-400" />
                         )}
                         <span>{skill.name}</span>
                         <span className="text-[10px] opacity-60">({skill.level})</span>
