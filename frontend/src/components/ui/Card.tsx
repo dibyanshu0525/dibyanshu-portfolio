@@ -14,9 +14,9 @@ export function Card({
   return (
     <div
       className={cn(
-        "rounded-2xl border border-slate-200/90 bg-white p-6 shadow-[0_2px_12px_rgba(25,35,70,0.02)] transition dark:border-slate-800 dark:bg-[#111827] dark:shadow-none",
+        "rounded-2xl border border-ebony-200/80 bg-white p-6 shadow-[0_2px_12px_rgba(28,27,23,0.05)] transition dark:border-ebony-800 dark:bg-ebony-900 dark:shadow-none",
         hover &&
-          "hover:-translate-y-0.5 hover:border-coral-200 hover:shadow-[0_8px_24px_rgba(40,35,90,0.06)] dark:hover:border-coral-500/30",
+          "hover:-translate-y-0.5 hover:border-coffee-bean-200 hover:shadow-[0_8px_24px_rgba(94,24,8,0.08)] dark:hover:border-coffee-bean-500/30",
         className
       )}
       {...props}
