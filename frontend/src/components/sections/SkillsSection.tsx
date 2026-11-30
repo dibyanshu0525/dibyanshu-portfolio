@@ -35,7 +35,7 @@ export default function SkillsSection() {
               <Card key={category.title} hover className="flex flex-col justify-between">
                 <div>
                   <div className="flex items-center gap-3">
-                    <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-violet-50 text-violet-600 dark:bg-violet-950/60 dark:text-violet-300">
+                    <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-coral-50 text-coral-600 dark:bg-coral-950/60 dark:text-coral-300">
                       <Icon size={20} />
                     </span>
                     <div>
@@ -54,12 +54,12 @@ export default function SkillsSection() {
                         key={skill.name}
                         className={`inline-flex items-center gap-1.5 rounded-xl border px-3 py-1.5 text-[12px] font-medium transition ${
                           skill.highlight
-                            ? "border-violet-200 bg-violet-50/60 text-violet-800 font-semibold dark:border-violet-900/50 dark:bg-violet-950/40 dark:text-violet-300"
+                            ? "border-coral-200 bg-coral-50/60 text-coral-800 font-semibold dark:border-coral-900/50 dark:bg-coral-950/40 dark:text-coral-300"
                             : "border-slate-200/80 bg-white text-slate-700 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-300"
                         }`}
                       >
                         {skill.highlight && (
-                          <span className="h-1.5 w-1.5 rounded-full bg-violet-600 dark:bg-violet-400" />
+                          <span className="h-1.5 w-1.5 rounded-full bg-coral-500 dark:bg-coral-400" />
                         )}
                         <span>{skill.name}</span>
                         <span className="text-[10px] opacity-60">({skill.level})</span>
