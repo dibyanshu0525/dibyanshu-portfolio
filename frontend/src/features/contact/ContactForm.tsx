@@ -40,7 +40,7 @@ export function ContactForm() {
   return (
     <form
       onSubmit={handleSubmit}
-      className="rounded-2xl border border-slate-200/90 bg-white p-6 shadow-[0_2px_12px_rgba(25,35,70,0.02)] sm:p-8 dark:border-slate-800 dark:bg-[#111827]"
+      className="rounded-2xl border border-slate-200/90 bg-white p-6 shadow-[0_2px_12px_rgba(25,35,70,0.02)] sm:p-8 dark:border-slate-800 dark:bg-ebony-900"
     >
       <h3 className="text-lg font-bold tracking-tight text-slate-900 dark:text-white">
         Send a Message
@@ -50,8 +50,8 @@ export function ContactForm() {
       </p>
 
       {successMessage && (
-        <div className="mt-5 flex items-start gap-3 rounded-xl border border-emerald-200 bg-emerald-50 p-4 text-[13px] text-emerald-800 dark:border-emerald-900/50 dark:bg-emerald-950/40 dark:text-emerald-300">
-          <CheckCircle2 size={18} className="shrink-0 text-emerald-600 mt-0.5" />
+        <div className="mt-5 flex items-start gap-3 rounded-xl border border-emerald-200 bg-emerald-50 p-4 text-[13px] text-muted-teal-800 dark:border-muted-teal-900/50 dark:bg-muted-teal-950/40 dark:text-muted-teal-300">
+          <CheckCircle2 size={18} className="shrink-0 text-muted-teal-600 mt-0.5" />
           <span>{successMessage}</span>
         </div>
       )}
@@ -77,7 +77,7 @@ export function ContactForm() {
                 setFormData({ ...formData, name: e.target.value })
               }
               placeholder="e.g. Sarah Jenkins"
-              className="w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-[13px] text-slate-900 outline-none transition focus:border-violet-600 focus:ring-1 focus:ring-violet-600 dark:border-slate-800 dark:bg-slate-900 dark:text-white dark:focus:border-violet-500"
+              className="w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-[13px] text-slate-900 outline-none transition focus:border-coffee-bean-600 focus:ring-1 focus:ring-coffee-bean-600 dark:border-ebony-800 dark:bg-ebony-900 dark:text-white-smoke-50 dark:focus:border-coffee-bean-400"
             />
           </div>
 
@@ -93,7 +93,7 @@ export function ContactForm() {
                 setFormData({ ...formData, email: e.target.value })
               }
               placeholder="sarah@company.com"
-              className="w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-[13px] text-slate-900 outline-none transition focus:border-violet-600 focus:ring-1 focus:ring-violet-600 dark:border-slate-800 dark:bg-slate-900 dark:text-white dark:focus:border-violet-500"
+              className="w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-[13px] text-slate-900 outline-none transition focus:border-coffee-bean-600 focus:ring-1 focus:ring-coffee-bean-600 dark:border-ebony-800 dark:bg-ebony-900 dark:text-white-smoke-50 dark:focus:border-coffee-bean-400"
             />
           </div>
         </div>
@@ -110,7 +110,7 @@ export function ContactForm() {
               setFormData({ ...formData, subject: e.target.value })
             }
             placeholder="e.g. Lead BI Engineer Opportunity / Project Inquiry"
-            className="w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-[13px] text-slate-900 outline-none transition focus:border-violet-600 focus:ring-1 focus:ring-violet-600 dark:border-slate-800 dark:bg-slate-900 dark:text-white dark:focus:border-violet-500"
+            className="w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-[13px] text-slate-900 outline-none transition focus:border-coffee-bean-600 focus:ring-1 focus:ring-coffee-bean-600 dark:border-ebony-800 dark:bg-ebony-900 dark:text-white-smoke-50 dark:focus:border-coffee-bean-400"
           />
         </div>
 
@@ -126,14 +126,14 @@ export function ContactForm() {
               setFormData({ ...formData, message: e.target.value })
             }
             placeholder="Tell me about your initiative, challenges, or goals..."
-            className="w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-[13px] text-slate-900 outline-none transition focus:border-violet-600 focus:ring-1 focus:ring-violet-600 dark:border-slate-800 dark:bg-slate-900 dark:text-white dark:focus:border-violet-500"
+            className="w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-[13px] text-slate-900 outline-none transition focus:border-coffee-bean-600 focus:ring-1 focus:ring-coffee-bean-600 dark:border-ebony-800 dark:bg-ebony-900 dark:text-white-smoke-50 dark:focus:border-coffee-bean-400"
           />
         </div>
 
         <button
           type="submit"
           disabled={loading}
-          className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-violet-600 to-indigo-600 px-5 py-3 text-[13px] font-semibold text-white shadow-md shadow-indigo-950/20 transition hover:from-violet-500 hover:to-indigo-500 disabled:opacity-50"
+          className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-coffee-bean-600 to-tan-500 px-5 py-3 text-[13px] font-semibold text-white shadow-md shadow-coffee-bean-950/20 transition hover:from-coffee-bean-500 hover:to-tan-400 disabled:opacity-50"
         >
           {loading ? (
             <>
