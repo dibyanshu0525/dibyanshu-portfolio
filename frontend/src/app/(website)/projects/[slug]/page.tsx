@@ -66,7 +66,7 @@ export default async function ProjectDetailsPage({ params }: ProjectDetailsPageP
         {/* Header section */}
         <div className="space-y-4">
           <div className="flex flex-wrap items-center gap-2.5">
-            <Badge variant={isDataPilot ? "violet" : "emerald"} size="md">
+            <Badge variant={isDataPilot ? "coral" : "emerald"} size="md">
               {project.category}
             </Badge>
             <span className="text-[12px] text-slate-400 dark:text-slate-500">
