@@ -60,19 +60,19 @@ export default function AboutPage() {
                 </h4>
                 <div className="grid grid-cols-1 gap-2.5 sm:grid-cols-2 text-[13px] text-slate-700 dark:text-slate-300">
                   <div className="flex items-center gap-2">
-                    <CheckCircle2 size={16} className="text-emerald-500" />
+                    <CheckCircle2 size={16} className="text-muted-teal-600" />
                     <span>Star Schema &amp; Cardinality Reduction</span>
                   </div>
                   <div className="flex items-center gap-2">
-                    <CheckCircle2 size={16} className="text-emerald-500" />
+                    <CheckCircle2 size={16} className="text-muted-teal-600" />
                     <span>Query Folding &amp; Direct Lake Mode</span>
                   </div>
                   <div className="flex items-center gap-2">
-                    <CheckCircle2 size={16} className="text-emerald-500" />
+                    <CheckCircle2 size={16} className="text-muted-teal-600" />
                     <span>Governance via Databricks Unity Catalog</span>
                   </div>
                   <div className="flex items-center gap-2">
-                    <CheckCircle2 size={16} className="text-emerald-500" />
+                    <CheckCircle2 size={16} className="text-muted-teal-600" />
                     <span>AI-Driven Query Orchestration</span>
                   </div>
                 </div>
@@ -82,7 +82,7 @@ export default function AboutPage() {
             {/* Education */}
             <Card>
               <div className="flex items-center gap-2.5 mb-6">
-                <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-coral-50 text-coral-600 dark:bg-coral-950/60 dark:text-coral-300">
+                <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-coffee-bean-50 text-coffee-bean-700 dark:bg-coffee-bean-950/60 dark:text-coffee-bean-300">
                   <GraduationCap size={18} />
                 </span>
                 <h3 className="text-lg font-bold text-slate-900 dark:text-white">
@@ -94,14 +94,14 @@ export default function AboutPage() {
                 {siteConfig.education.map((edu, idx) => (
                   <div
                     key={idx}
-                    className="relative pl-6 border-l-2 border-coral-200 dark:border-coral-900/60 last:border-l-0"
+                    className="relative pl-6 border-l-2 border-coffee-bean-200 dark:border-coffee-bean-900/60 last:border-l-0"
                   >
-                    <span className="absolute -left-[5px] top-1.5 h-2 w-2 rounded-full bg-coral-500 dark:bg-coral-400" />
+                    <span className="absolute -left-[5px] top-1.5 h-2 w-2 rounded-full bg-coffee-bean-500 dark:bg-coffee-bean-400" />
                     <div className="flex flex-wrap items-center justify-between gap-1">
                       <h4 className="text-[14px] font-bold text-slate-900 dark:text-white">
                         {edu.degree}
                       </h4>
-                      <span className="text-[11px] font-semibold text-coral-600 dark:text-coral-400 bg-coral-50 dark:bg-coral-950/60 px-2 py-0.5 rounded">
+                      <span className="text-[11px] font-semibold text-tan-700 dark:text-tan-300 bg-tan-50 dark:bg-tan-950/60 px-2 py-0.5 rounded">
                         {edu.grade}
                       </span>
                     </div>
@@ -142,7 +142,7 @@ export default function AboutPage() {
                 </div>
                 <div className="flex items-center justify-between py-1.5">
                   <span className="text-slate-500">Email</span>
-                  <a href={siteConfig.links.email} className="font-semibold text-coral-600 hover:underline">
+                  <a href={siteConfig.links.email} className="font-semibold text-coffee-bean-600 hover:underline">
                     {siteConfig.email}
                   </a>
                 </div>
@@ -152,7 +152,7 @@ export default function AboutPage() {
                 <a
                   href={siteConfig.resumePath}
                   download="Dibyanshu_Sharma_Resume.pdf"
-                  className="flex w-full items-center justify-center gap-2 rounded-xl bg-slate-900 py-2.5 text-[12px] font-semibold text-white shadow-sm hover:bg-slate-800 dark:bg-white dark:text-slate-900 dark:hover:bg-slate-100"
+                  className="flex w-full items-center justify-center gap-2 rounded-xl bg-coffee-bean-600 py-2.5 text-[12px] font-semibold text-white shadow-sm hover:bg-coffee-bean-700 dark:bg-coffee-bean-400 dark:text-coffee-bean-950 dark:hover:bg-coffee-bean-300"
                 >
                   <FileDown size={15} /> Download Resume PDF
                 </a>
@@ -161,7 +161,7 @@ export default function AboutPage() {
 
             <Card>
               <div className="flex items-center gap-2 mb-4">
-                <Award size={18} className="text-coral-600 dark:text-coral-400" />
+                <Award size={18} className="text-coffee-bean-600 dark:text-coffee-bean-400" />
                 <h3 className="text-base font-bold text-slate-900 dark:text-white">
                   Microsoft Credentials
                 </h3>
@@ -171,7 +171,7 @@ export default function AboutPage() {
                 {siteConfig.certifications.map((cert) => (
                   <div
                     key={cert.code}
-                    className="rounded-xl border border-slate-100 bg-slate-50/70 p-3 dark:border-slate-800 dark:bg-slate-900/60"
+                    className="rounded-xl border border-slate-100 bg-white-smoke-50/80 p-3 dark:border-slate-800 dark:bg-slate-900/60"
                   >
                     <span className="rounded bg-coral-100 px-1.5 py-0.5 text-[9px] font-bold text-coral-700 dark:bg-coral-950 dark:text-coral-300">
                       {cert.code}
