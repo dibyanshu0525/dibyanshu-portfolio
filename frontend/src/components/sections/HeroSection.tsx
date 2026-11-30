@@ -16,20 +16,20 @@ export default function HeroSection() {
   return (
     <section className="relative overflow-hidden pt-12 pb-16 md:pt-20 md:pb-24">
       {/* Subtle background glow */}
-      <div className="pointer-events-none absolute -top-40 left-1/2 -z-10 h-[500px] w-[800px] -translate-x-1/2 rounded-full bg-gradient-to-tr from-coral-500/10 via-coral-500/10 to-transparent blur-3xl dark:from-coral-500/15 dark:via-coral-500/15" />
+      <div className="pointer-events-none absolute -top-40 left-1/2 -z-10 h-[500px] w-[800px] -translate-x-1/2 rounded-full bg-gradient-to-tr from-coffee-bean-500/10 via-tan-500/10 to-transparent blur-3xl dark:from-coffee-bean-500/15 dark:via-tan-500/15" />
 
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col items-center text-center">
           {/* Eyebrow badge */}
-          <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-coral-100 bg-white px-3.5 py-1.5 text-[11px] font-semibold uppercase tracking-[0.12em] text-coral-700 shadow-[0_2px_12px_rgba(50,40,100,0.04)] dark:border-coral-900/50 dark:bg-slate-900/80 dark:text-coral-300">
-            <span className="flex h-2 w-2 rounded-full bg-emerald-500 animate-pulse" />
+          <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-coffee-bean-100 bg-white-smoke-50 px-3.5 py-1.5 text-[11px] font-semibold uppercase tracking-[0.12em] text-coffee-bean-700 shadow-[0_2px_12px_rgba(94,24,8,0.06)] dark:border-coffee-bean-800/60 dark:bg-ebony-900/80 dark:text-coffee-bean-300">
+            <span className="flex h-2 w-2 rounded-full bg-muted-teal-500 animate-pulse" />
             <span>Consultant @ Deloitte Pune · 5.2+ Years Experience</span>
           </div>
 
           {/* Main Title */}
           <h1 className="max-w-4xl text-3xl font-bold tracking-[-0.04em] text-slate-900 sm:text-5xl md:text-6xl dark:text-white">
             Engineering Enterprise BI &amp;{" "}
-            <span className="bg-gradient-to-r from-coral-500 via-tangerine-500 to-coral-600 bg-clip-text text-transparent">
+            <span className="bg-gradient-to-r from-coffee-bean-600 via-tan-500 to-coffee-bean-700 bg-clip-text text-transparent">
               AI Solutions
             </span>{" "}
             That Scale.
@@ -61,14 +61,14 @@ export default function HeroSection() {
               size="lg"
               className="gap-2"
             >
-              <BookOpen size={16} className="text-coral-600 dark:text-coral-400" />
+              <BookOpen size={16} className="text-coffee-bean-600 dark:text-coffee-bean-400" />
               <span>Read Medium Articles</span>
             </Button>
 
             <a
               href={siteConfig.resumePath}
               download="Dibyanshu_Sharma_Resume.pdf"
-              className="inline-flex h-11 items-center justify-center gap-2 rounded-xl border border-slate-200 bg-white px-5 text-[14px] font-medium text-slate-700 shadow-sm transition hover:bg-slate-50 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-300 dark:hover:bg-slate-800"
+              className="inline-flex h-11 items-center justify-center gap-2 rounded-xl border border-slate-200 bg-white px-5 text-[14px] font-medium text-slate-700 shadow-sm transition hover:bg-slate-50 dark:border-slate-800 dark:bg-ebony-900 dark:text-white-smoke-200 dark:hover:bg-ebony-800"
             >
               <FileDown size={16} />
               <span>Resume PDF</span>
@@ -77,7 +77,7 @@ export default function HeroSection() {
 
           {/* Quick stats cards */}
           <div className="mt-14 grid w-full max-w-4xl grid-cols-2 gap-3 sm:grid-cols-4 sm:gap-4">
-            <div className="rounded-2xl border border-slate-200/80 bg-white/80 p-4 text-center backdrop-blur shadow-[0_2px_10px_rgba(25,35,70,0.02)] dark:border-slate-800 dark:bg-slate-900/60">
+            <div className="rounded-2xl border border-slate-200/80 bg-white/80 p-4 text-center backdrop-blur shadow-[0_2px_10px_rgba(25,35,70,0.02)] dark:border-slate-800 dark:bg-ebony-900/60">
               <p className="text-2xl font-bold tracking-tight text-slate-900 dark:text-white sm:text-3xl">
                 5.2+
               </p>
@@ -86,7 +86,7 @@ export default function HeroSection() {
               </p>
             </div>
 
-            <div className="rounded-2xl border border-slate-200/80 bg-white/80 p-4 text-center backdrop-blur shadow-[0_2px_10px_rgba(25,35,70,0.02)] dark:border-slate-800 dark:bg-slate-900/60">
+            <div className="rounded-2xl border border-slate-200/80 bg-white/80 p-4 text-center backdrop-blur shadow-[0_2px_10px_rgba(25,35,70,0.02)] dark:border-slate-800 dark:bg-ebony-900/60">
               <p className="text-2xl font-bold tracking-tight text-slate-900 dark:text-white sm:text-3xl">
                 50+
               </p>
@@ -95,7 +95,7 @@ export default function HeroSection() {
               </p>
             </div>
 
-            <div className="rounded-2xl border border-slate-200/80 bg-white/80 p-4 text-center backdrop-blur shadow-[0_2px_10px_rgba(25,35,70,0.02)] dark:border-slate-800 dark:bg-slate-900/60">
+            <div className="rounded-2xl border border-slate-200/80 bg-white/80 p-4 text-center backdrop-blur shadow-[0_2px_10px_rgba(25,35,70,0.02)] dark:border-slate-800 dark:bg-ebony-900/60">
               <p className="text-2xl font-bold tracking-tight text-slate-900 dark:text-white sm:text-3xl">
                 30+
               </p>
@@ -104,7 +104,7 @@ export default function HeroSection() {
               </p>
             </div>
 
-            <div className="rounded-2xl border border-slate-200/80 bg-white/80 p-4 text-center backdrop-blur shadow-[0_2px_10px_rgba(25,35,70,0.02)] dark:border-slate-800 dark:bg-slate-900/60">
+            <div className="rounded-2xl border border-slate-200/80 bg-white/80 p-4 text-center backdrop-blur shadow-[0_2px_10px_rgba(25,35,70,0.02)] dark:border-slate-800 dark:bg-ebony-900/60">
               <p className="text-2xl font-bold tracking-tight text-slate-900 dark:text-white sm:text-3xl">
                 4x
               </p>
