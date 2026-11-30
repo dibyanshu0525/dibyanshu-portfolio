@@ -43,7 +43,7 @@ export default function ExperiencePage() {
               <div className="flex flex-col justify-between gap-3 border-b border-slate-100 pb-5 sm:flex-row sm:items-center dark:border-slate-800/80">
                 <div>
                   <div className="flex items-center gap-2.5">
-                    <span className="flex h-8 w-8 items-center justify-center rounded-xl bg-violet-50 text-violet-600 dark:bg-violet-950/60 dark:text-violet-300">
+                    <span className="flex h-8 w-8 items-center justify-center rounded-xl bg-coral-50 text-coral-600 dark:bg-coral-950/60 dark:text-coral-300">
                       <Briefcase size={16} />
                     </span>
                     <h2 className="text-xl font-bold text-slate-900 dark:text-white">
@@ -62,7 +62,7 @@ export default function ExperiencePage() {
                   <Badge variant="emerald" size="md" dot>
                     Active Role
                   </Badge>
-                  <Badge variant="violet" size="md">
+                  <Badge variant="coral" size="md">
                     5.2+ Years
                   </Badge>
                 </div>
@@ -91,7 +91,7 @@ export default function ExperiencePage() {
                     >
                       <CheckCircle2
                         size={17}
-                        className="shrink-0 text-violet-600 mt-0.5 dark:text-violet-400"
+                        className="shrink-0 text-coral-600 mt-0.5 dark:text-coral-400"
                       />
                       <span>{bullet}</span>
                     </div>
@@ -132,7 +132,7 @@ export default function ExperiencePage() {
             {siteConfig.certifications.map((cert) => (
               <Card key={cert.code} hover className="flex flex-col justify-between">
                 <div>
-                  <span className="rounded bg-violet-50 px-2 py-0.5 text-[10px] font-bold text-violet-700 dark:bg-violet-950/60 dark:text-violet-300">
+                  <span className="rounded bg-coral-50 px-2 py-0.5 text-[10px] font-bold text-coral-700 dark:bg-coral-950/60 dark:text-coral-300">
                     {cert.code}
                   </span>
                   <h3 className="mt-3 text-[14px] font-bold text-slate-900 dark:text-white">
