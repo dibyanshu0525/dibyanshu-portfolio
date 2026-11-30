@@ -20,11 +20,11 @@ export function ProjectCard({ project }: ProjectCardProps) {
   const isDataPilot = project.slug.includes("datapilot");
 
   return (
-    <div className="group relative flex flex-col justify-between rounded-2xl border border-slate-200/90 bg-white p-6 shadow-[0_2px_12px_rgba(25,35,70,0.02)] transition duration-200 hover:-translate-y-1 hover:border-violet-300 hover:shadow-[0_12px_30px_rgba(40,35,90,0.07)] dark:border-slate-800 dark:bg-[#111827] dark:hover:border-violet-500/40">
+    <div className="group relative flex flex-col justify-between rounded-2xl border border-slate-200/90 bg-white p-6 shadow-[0_2px_12px_rgba(25,35,70,0.02)] transition duration-200 hover:-translate-y-1 hover:border-coffee-bean-300 hover:shadow-[0_12px_30px_rgba(94,24,8,0.09)] dark:border-slate-800 dark:bg-ebony-900 dark:hover:border-coffee-bean-500/40">
       <div>
         {/* Top Badges */}
         <div className="mb-4 flex flex-wrap items-center justify-between gap-2">
-          <Badge variant={isDataPilot ? "coral" : "emerald"} size="sm">
+          <Badge variant={isDataPilot ? "coffee" : "teal"} size="sm">
             {project.category}
           </Badge>
           <span className="text-[11px] font-medium text-slate-400 dark:text-slate-500">
@@ -33,7 +33,7 @@ export function ProjectCard({ project }: ProjectCardProps) {
         </div>
 
         {/* Title */}
-        <h3 className="text-lg font-bold tracking-tight text-slate-900 group-hover:text-violet-600 transition dark:text-white dark:group-hover:text-violet-400">
+        <h3 className="text-lg font-bold tracking-tight text-slate-900 group-hover:text-coffee-bean-600 transition dark:text-white dark:group-hover:text-coffee-bean-400">
           <Link href={`/projects/${project.slug}`} className="focus:outline-none">
             {project.title}
           </Link>
@@ -51,7 +51,7 @@ export function ProjectCard({ project }: ProjectCardProps) {
 
         {/* Key Metrics Chips */}
         {project.metrics && project.metrics.length > 0 && (
-          <div className="mt-5 grid grid-cols-2 gap-2 rounded-xl border border-slate-100 bg-[#F7F8FC] p-2.5 dark:border-slate-800/80 dark:bg-slate-900/60">
+          <div className="mt-5 grid grid-cols-2 gap-2 rounded-xl border border-slate-100 bg-white-smoke-50 p-2.5 dark:border-slate-800/80 dark:bg-slate-900/60">
             {project.metrics.slice(0, 2).map((m, idx) => (
               <div key={idx} className="px-1.5">
                 <p className="text-[10px] font-medium text-slate-400 dark:text-slate-500 truncate">
@@ -87,7 +87,7 @@ export function ProjectCard({ project }: ProjectCardProps) {
       <div className="mt-6 flex items-center justify-between border-t border-slate-100 pt-4 dark:border-slate-800/80">
         <Link
           href={`/projects/${project.slug}`}
-          className="inline-flex items-center gap-1 text-[12px] font-semibold text-violet-600 transition hover:text-violet-700 dark:text-violet-400 dark:hover:text-violet-300"
+          className="inline-flex items-center gap-1 text-[12px] font-semibold text-coffee-bean-600 transition hover:text-coffee-bean-700 dark:text-coffee-bean-400 dark:hover:text-coffee-bean-300"
         >
           <span>View Deep Dive</span>
           <ArrowUpRight size={14} />
