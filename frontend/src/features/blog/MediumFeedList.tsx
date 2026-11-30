@@ -20,9 +20,9 @@ export function MediumFeedList() {
   return (
     <div>
       {/* Feed Status and Controls Header */}
-      <div className="mb-8 flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-slate-200/80 bg-white p-4 shadow-[0_2px_10px_rgba(25,35,70,0.02)] sm:p-5 dark:border-slate-800 dark:bg-[#111827]">
+      <div className="mb-8 flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-slate-200/80 bg-white p-4 shadow-[0_2px_10px_rgba(25,35,70,0.02)] sm:p-5 dark:border-slate-800 dark:bg-ebony-900">
         <div className="flex items-center gap-3">
-          <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-violet-50 text-violet-600 dark:bg-violet-950/50 dark:text-violet-300">
+          <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-coffee-bean-50 text-coffee-bean-700 dark:bg-coffee-bean-950/50 dark:text-coffee-bean-300">
             <BookOpen size={20} />
           </div>
           <div>
@@ -34,16 +34,16 @@ export function MediumFeedList() {
                 className={cn(
                   "inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-[9px] font-semibold uppercase tracking-wider",
                   source === "medium_live" || source === "backend"
-                    ? "bg-emerald-50 text-emerald-700 dark:bg-emerald-950/60 dark:text-emerald-300"
-                    : "bg-amber-50 text-amber-700 dark:bg-amber-950/60 dark:text-amber-300"
+                    ? "bg-muted-teal-50 text-muted-teal-700 dark:bg-muted-teal-950/60 dark:text-muted-teal-300"
+                    : "bg-tan-50 text-tan-800 dark:bg-tan-950/60 dark:text-tan-200"
                 )}
               >
                 <span
                   className={cn(
                     "h-1.5 w-1.5 rounded-full",
                     source === "medium_live" || source === "backend"
-                      ? "bg-emerald-500 animate-pulse"
-                      : "bg-amber-500"
+                      ? "bg-muted-teal-500 animate-pulse"
+                      : "bg-tan-500"
                   )}
                 />
                 {source === "backend"
@@ -59,7 +59,7 @@ export function MediumFeedList() {
                 href={siteConfig.links.medium}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="underline hover:text-violet-600 dark:hover:text-violet-400"
+                className="underline hover:text-coffee-bean-600 dark:hover:text-coffee-bean-400"
               >
                 medium.com/@{siteConfig.author.replace(" ", "")}
               </a>
@@ -86,7 +86,7 @@ export function MediumFeedList() {
             href={siteConfig.links.medium}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-1.5 rounded-xl bg-slate-900 px-3.5 py-2 text-[11px] font-semibold text-white shadow-sm transition hover:bg-slate-800 dark:bg-white dark:text-slate-900 dark:hover:bg-slate-100"
+            className="inline-flex items-center gap-1.5 rounded-xl bg-coffee-bean-600 px-3.5 py-2 text-[11px] font-semibold text-white shadow-sm transition hover:bg-coffee-bean-700 dark:bg-coffee-bean-400 dark:text-coffee-bean-950 dark:hover:bg-coffee-bean-300"
           >
             <span>Follow on Medium</span>
             <ExternalLink size={12} />
@@ -104,7 +104,7 @@ export function MediumFeedList() {
               className={cn(
                 "rounded-xl px-3.5 py-1.5 text-[12px] font-medium capitalize transition duration-150",
                 selectedCategory === cat
-                  ? "bg-slate-900 text-white shadow-sm dark:bg-white dark:text-slate-900"
+                  ? "bg-coffee-bean-600 text-white shadow-sm dark:bg-coffee-bean-400 dark:text-coffee-bean-950"
                   : "border border-slate-200 bg-white text-slate-600 hover:bg-slate-50 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-300 dark:hover:bg-slate-800"
               )}
             >
