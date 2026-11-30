@@ -24,7 +24,7 @@ export function ProjectCard({ project }: ProjectCardProps) {
       <div>
         {/* Top Badges */}
         <div className="mb-4 flex flex-wrap items-center justify-between gap-2">
-          <Badge variant={isDataPilot ? "violet" : "emerald"} size="sm">
+          <Badge variant={isDataPilot ? "coral" : "emerald"} size="sm">
             {project.category}
           </Badge>
           <span className="text-[11px] font-medium text-slate-400 dark:text-slate-500">
