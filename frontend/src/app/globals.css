@@ -2,87 +2,93 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Brand palette */
+/* Coffee Bean + earthy neutral brand system */
 :root {
   color-scheme: light;
-  --color-vibrant-coral-50: #fdeae8;
-  --color-vibrant-coral-100: #fad5d1;
-  --color-vibrant-coral-200: #f6aca2;
-  --color-vibrant-coral-300: #f18274;
-  --color-vibrant-coral-400: #ed5945;
-  --color-vibrant-coral-500: #e82f17;
-  --color-vibrant-coral-600: #ba2612;
-  --color-vibrant-coral-700: #8b1c0e;
-  --color-vibrant-coral-800: #5d1309;
-  --color-vibrant-coral-900: #2e0905;
-  --color-vibrant-coral-950: #200703;
 
-  --color-emerald-50: #ebf9f2;
-  --color-emerald-100: #d8f3e5;
-  --color-emerald-200: #b0e8ca;
-  --color-emerald-300: #89dcb0;
-  --color-emerald-400: #62d095;
-  --color-emerald-500: #3bc47b;
-  --color-emerald-600: #2f9d62;
-  --color-emerald-700: #23764a;
-  --color-emerald-800: #174f31;
-  --color-emerald-900: #0c2719;
-  --color-emerald-950: #081b11;
+  --color-coffee-bean-50: #fdebe8;
+  --color-coffee-bean-100: #fbd8d0;
+  --color-coffee-bean-200: #f7b1a1;
+  --color-coffee-bean-300: #f38a72;
+  --color-coffee-bean-400: #ef6343;
+  --color-coffee-bean-500: #eb3c14;
+  --color-coffee-bean-600: #bc3010;
+  --color-coffee-bean-700: #8d240c;
+  --color-coffee-bean-800: #5e1808;
+  --color-coffee-bean-900: #2f0c04;
+  --color-coffee-bean-950: #210803;
 
-  --color-fresh-sky-50: #eaf5fb;
-  --color-fresh-sky-100: #d5ecf6;
-  --color-fresh-sky-200: #abd8ed;
-  --color-fresh-sky-300: #81c5e4;
-  --color-fresh-sky-400: #57b1db;
-  --color-fresh-sky-500: #2d9ed2;
-  --color-fresh-sky-600: #247ea8;
-  --color-fresh-sky-700: #1b5f7e;
-  --color-fresh-sky-800: #123f54;
-  --color-fresh-sky-900: #09202a;
-  --color-fresh-sky-950: #06161d;
+  --color-ebony-50: #f3f3f1;
+  --color-ebony-100: #e8e7e3;
+  --color-ebony-200: #d0cec8;
+  --color-ebony-300: #b9b6ac;
+  --color-ebony-400: #a19e91;
+  --color-ebony-500: #8a8675;
+  --color-ebony-600: #6e6b5e;
+  --color-ebony-700: #535046;
+  --color-ebony-800: #37352f;
+  --color-ebony-900: #1c1b17;
+  --color-ebony-950: #131310;
 
-  --color-sunflower-gold-50: #fef5e6;
-  --color-sunflower-gold-100: #fdecce;
-  --color-sunflower-gold-200: #fcd99c;
-  --color-sunflower-gold-300: #fac66b;
-  --color-sunflower-gold-400: #f9b339;
-  --color-sunflower-gold-500: #f79f08;
-  --color-sunflower-gold-600: #c68006;
-  --color-sunflower-gold-700: #946005;
-  --color-sunflower-gold-800: #634003;
-  --color-sunflower-gold-900: #312002;
-  --color-sunflower-gold-950: #231601;
+  --color-muted-teal-50: #f0f5f0;
+  --color-muted-teal-100: #e1eae1;
+  --color-muted-teal-200: #c3d5c3;
+  --color-muted-teal-300: #a5c0a6;
+  --color-muted-teal-400: #87ab88;
+  --color-muted-teal-500: #69966a;
+  --color-muted-teal-600: #547855;
+  --color-muted-teal-700: #3f5a40;
+  --color-muted-teal-800: #2a3c2a;
+  --color-muted-teal-900: #151e15;
+  --color-muted-teal-950: #0f150f;
 
-  --color-tangerine-dream-50: #fdece7;
-  --color-tangerine-dream-100: #fcd9cf;
-  --color-tangerine-dream-200: #f9b39f;
-  --color-tangerine-dream-300: #f68c6f;
-  --color-tangerine-dream-400: #f3663f;
-  --color-tangerine-dream-500: #f0400f;
-  --color-tangerine-dream-600: #c0330c;
-  --color-tangerine-dream-700: #902609;
-  --color-tangerine-dream-800: #601a06;
-  --color-tangerine-dream-900: #300d03;
-  --color-tangerine-dream-950: #220902;
+  --color-tan-50: #f8f4ed;
+  --color-tan-100: #f1e8da;
+  --color-tan-200: #e3d1b5;
+  --color-tan-300: #d5bb90;
+  --color-tan-400: #c7a46b;
+  --color-tan-500: #b98d46;
+  --color-tan-600: #947138;
+  --color-tan-700: #6f552a;
+  --color-tan-800: #4a381c;
+  --color-tan-900: #251c0e;
+  --color-tan-950: #1a140a;
 
-  --background: #fffaf9;
-  --foreground: #29211f;
+  --color-white-smoke-50: #f3f1f2;
+  --color-white-smoke-100: #e8e3e6;
+  --color-white-smoke-200: #d0c8cc;
+  --color-white-smoke-300: #b9acb3;
+  --color-white-smoke-400: #a19199;
+  --color-white-smoke-500: #8a7580;
+  --color-white-smoke-600: #6e5e66;
+  --color-white-smoke-700: #53464d;
+  --color-white-smoke-800: #372f33;
+  --color-white-smoke-900: #1c171a;
+  --color-white-smoke-950: #131012;
+
+  /* Semantic surfaces */
+  --background: var(--color-tan-50);
+  --foreground: var(--color-ebony-950);
   --surface: #ffffff;
-  --surface-muted: #fff2f0;
-  --border: #f2d8d4;
-  --primary: var(--color-vibrant-coral-500);
+  --surface-muted: var(--color-white-smoke-50);
+  --border: var(--color-ebony-200);
+  --primary: var(--color-coffee-bean-500);
   --primary-foreground: #ffffff;
+  --positive: var(--color-muted-teal-600);
+  --highlight: var(--color-tan-500);
 }
 
 .dark {
   color-scheme: dark;
-  --background: #160d0b;
-  --foreground: #fff5f3;
-  --surface: #211310;
-  --surface-muted: #2e1915;
-  --border: #4a2922;
-  --primary: var(--color-vibrant-coral-400);
-  --primary-foreground: #200703;
+  --background: var(--color-ebony-950);
+  --foreground: var(--color-white-smoke-50);
+  --surface: var(--color-ebony-900);
+  --surface-muted: var(--color-ebony-800);
+  --border: var(--color-ebony-700);
+  --primary: var(--color-coffee-bean-400);
+  --primary-foreground: var(--color-coffee-bean-950);
+  --positive: var(--color-muted-teal-400);
+  --highlight: var(--color-tan-300);
 }
 
 html {
@@ -98,16 +104,16 @@ body {
 }
 
 ::selection {
-  background: var(--color-vibrant-coral-200);
-  color: var(--color-vibrant-coral-950);
+  background: var(--color-coffee-bean-200);
+  color: var(--color-coffee-bean-950);
 }
 
 .dark ::selection {
-  background: var(--color-vibrant-coral-700);
-  color: #fffaf9;
+  background: var(--color-coffee-bean-700);
+  color: var(--color-white-smoke-50);
 }
 
-/* Subtle scrollbars */
+/* Subtle palette-matched scrollbars */
 ::-webkit-scrollbar {
   width: 6px;
   height: 6px;
@@ -118,23 +124,22 @@ body {
 }
 
 ::-webkit-scrollbar-thumb {
-  background: rgba(186, 38, 18, 0.22);
+  background: var(--color-ebony-300);
   border-radius: 9999px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: rgba(186, 38, 18, 0.42);
+  background: var(--color-coffee-bean-400);
 }
 
 .dark ::-webkit-scrollbar-thumb {
-  background: rgba(237, 89, 69, 0.28);
+  background: var(--color-ebony-700);
 }
 
 .dark ::-webkit-scrollbar-thumb:hover {
-  background: rgba(237, 89, 69, 0.48);
+  background: var(--color-coffee-bean-600);
 }
 
-/* Animations */
 @keyframes pulseSubtle {
   0%, 100% { opacity: 1; transform: scale(1); }
   50% { opacity: 0.85; transform: scale(0.98); }
