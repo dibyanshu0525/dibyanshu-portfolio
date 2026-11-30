@@ -32,11 +32,11 @@ export const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(
       secondary:
         "bg-white border border-slate-200 text-slate-800 hover:bg-slate-50 dark:bg-slate-800 dark:border-slate-700 dark:text-slate-200 dark:hover:bg-slate-700",
       outline:
-        "border border-slate-200/90 text-slate-700 hover:border-violet-300 hover:bg-violet-50/50 dark:border-slate-700 dark:text-slate-300 dark:hover:border-violet-500/40 dark:hover:bg-violet-950/20",
+        "border border-slate-200/90 text-slate-700 hover:border-coral-300 hover:bg-coral-50/50 dark:border-slate-700 dark:text-slate-300 dark:hover:border-coral-500/40 dark:hover:bg-coral-950/20",
       ghost:
         "text-slate-600 hover:bg-slate-100 dark:text-slate-400 dark:hover:bg-slate-800 dark:hover:text-slate-200",
       gradient:
-        "bg-gradient-to-r from-violet-600 to-indigo-600 text-white hover:from-violet-500 hover:to-indigo-500 shadow-md shadow-indigo-950/20 hover:shadow-indigo-950/30 hover:-translate-y-0.5",
+        "bg-gradient-to-r from-coral-500 to-tangerine-500 text-white hover:from-coral-500 hover:to-coral-500 shadow-md shadow-coral-950/20 hover:shadow-coral-950/30 hover:-translate-y-0.5",
     };
 
     const sizes = {
