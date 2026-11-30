@@ -42,14 +42,14 @@ export default function ContactPage() {
 
               <div className="space-y-4 text-[13px]">
                 <div className="flex items-start gap-3">
-                  <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-coral-50 text-coral-600 dark:bg-coral-950/60 dark:text-coral-300">
+                  <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-coffee-bean-50 text-coffee-bean-700 dark:bg-coffee-bean-950/60 dark:text-coffee-bean-300">
                     <Mail size={16} />
                   </div>
                   <div>
                     <p className="text-[11px] font-semibold text-slate-400">Direct Email</p>
                     <a
                       href={`mailto:${siteConfig.email}`}
-                      className="font-semibold text-slate-800 hover:text-coral-600 transition dark:text-slate-200 dark:hover:text-coral-400"
+                      className="font-semibold text-slate-800 hover:text-coffee-bean-600 transition dark:text-slate-200 dark:hover:text-coffee-bean-400"
                     >
                       {siteConfig.email}
                     </a>
@@ -57,7 +57,7 @@ export default function ContactPage() {
                 </div>
 
                 <div className="flex items-start gap-3">
-                  <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-coral-50 text-coral-600 dark:bg-coral-950/60 dark:text-coral-300">
+                  <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-coffee-bean-50 text-coffee-bean-700 dark:bg-coffee-bean-950/60 dark:text-coffee-bean-300">
                     <Phone size={16} />
                   </div>
                   <div>
@@ -69,7 +69,7 @@ export default function ContactPage() {
                 </div>
 
                 <div className="flex items-start gap-3">
-                  <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-coral-50 text-coral-600 dark:bg-coral-950/60 dark:text-coral-300">
+                  <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-coffee-bean-50 text-coffee-bean-700 dark:bg-coffee-bean-950/60 dark:text-coffee-bean-300">
                     <MapPin size={16} />
                   </div>
                   <div>
@@ -85,7 +85,7 @@ export default function ContactPage() {
                 <a
                   href={siteConfig.resumePath}
                   download="Dibyanshu_Sharma_Resume.pdf"
-                  className="flex w-full items-center justify-center gap-2 rounded-xl bg-slate-900 py-2.5 text-[12px] font-semibold text-white shadow-sm hover:bg-slate-800 dark:bg-white dark:text-slate-900 dark:hover:bg-slate-100"
+                  className="flex w-full items-center justify-center gap-2 rounded-xl bg-coffee-bean-600 py-2.5 text-[12px] font-semibold text-white shadow-sm hover:bg-coffee-bean-700 dark:bg-coffee-bean-400 dark:text-coffee-bean-950 dark:hover:bg-coffee-bean-300"
                 >
                   <FileDown size={15} /> Download Resume PDF
                 </a>
@@ -101,7 +101,7 @@ export default function ContactPage() {
                   href={siteConfig.links.linkedin}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex items-center justify-between rounded-xl border border-slate-100 p-2.5 text-slate-700 hover:border-coral-300 hover:bg-coral-50/40 transition dark:border-slate-800 dark:text-slate-300 dark:hover:bg-slate-800"
+                  className="flex items-center justify-between rounded-xl border border-slate-100 p-2.5 text-slate-700 hover:border-coffee-bean-300 hover:bg-coffee-bean-50/40 transition dark:border-slate-800 dark:text-slate-300 dark:hover:bg-slate-800"
                 >
                   <span className="flex items-center gap-2">
                     <Linkedin size={16} className="text-blue-600" />
@@ -114,10 +114,10 @@ export default function ContactPage() {
                   href={siteConfig.links.medium}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex items-center justify-between rounded-xl border border-slate-100 p-2.5 text-slate-700 hover:border-coral-300 hover:bg-coral-50/40 transition dark:border-slate-800 dark:text-slate-300 dark:hover:bg-slate-800"
+                  className="flex items-center justify-between rounded-xl border border-slate-100 p-2.5 text-slate-700 hover:border-coffee-bean-300 hover:bg-coffee-bean-50/40 transition dark:border-slate-800 dark:text-slate-300 dark:hover:bg-slate-800"
                 >
                   <span className="flex items-center gap-2">
-                    <BookOpen size={16} className="text-emerald-600" />
+                    <BookOpen size={16} className="text-muted-teal-600" />
                     <span>Medium Stories</span>
                   </span>
                   <span className="text-[11px] text-slate-400">@dibyanshusharma16</span>
@@ -127,7 +127,7 @@ export default function ContactPage() {
                   href={siteConfig.links.github}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex items-center justify-between rounded-xl border border-slate-100 p-2.5 text-slate-700 hover:border-coral-300 hover:bg-coral-50/40 transition dark:border-slate-800 dark:text-slate-300 dark:hover:bg-slate-800"
+                  className="flex items-center justify-between rounded-xl border border-slate-100 p-2.5 text-slate-700 hover:border-coffee-bean-300 hover:bg-coffee-bean-50/40 transition dark:border-slate-800 dark:text-slate-300 dark:hover:bg-slate-800"
                 >
                   <span className="flex items-center gap-2">
                     <Github size={16} className="text-slate-800 dark:text-slate-200" />
