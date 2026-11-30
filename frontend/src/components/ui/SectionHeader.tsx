@@ -32,18 +32,18 @@ export function SectionHeader({
       {eyebrow && (
         <div
           className={cn(
-            "mb-3.5 inline-flex items-center gap-2 rounded-full border border-violet-100 bg-white px-3 py-1.5 text-[10px] font-semibold uppercase tracking-[0.14em] text-violet-700 shadow-[0_2px_10px_rgba(50,40,100,0.03)] dark:border-violet-900/60 dark:bg-slate-900 dark:text-violet-300",
+            "mb-3.5 inline-flex items-center gap-2 rounded-full border border-coffee-bean-100 bg-white-smoke-50 px-3 py-1.5 text-[10px] font-semibold uppercase tracking-[0.14em] text-coffee-bean-700 shadow-[0_2px_10px_rgba(94,24,8,0.05)] dark:border-coffee-bean-900/60 dark:bg-ebony-900 dark:text-coffee-bean-300",
             isCenter && "justify-center"
           )}
         >
-          <Sparkles size={11} className="text-violet-600 dark:text-violet-400" />
+          <Sparkles size={11} className="text-coffee-bean-600 dark:text-coffee-bean-400" />
           {eyebrow}
         </div>
       )}
       <h2 className="text-2xl font-bold tracking-[-0.035em] text-slate-900 sm:text-3xl md:text-4xl dark:text-white">
         {title}{" "}
         {highlight && (
-          <span className="bg-gradient-to-r from-violet-600 to-indigo-500 bg-clip-text text-transparent">
+          <span className="bg-gradient-to-r from-coffee-bean-600 to-tan-500 bg-clip-text text-transparent">
             {highlight}
           </span>
         )}
